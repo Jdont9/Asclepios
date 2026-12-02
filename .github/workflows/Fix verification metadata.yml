@@ -1,17 +1,27 @@
 name: Fix verification metadata
-# À lancer à la main (Actions > Fix verification metadata > Run workflow)
-# en choisissant la branche de la PR Dependabot (ex. dependabot/gradle/...).
-# Régénère gradle/verification-metadata.xml et commit sur cette branche.
+# Actions > Fix verification metadata > Run workflow
+# - "Use workflow from" : la branche où ce fichier existe (stable, master...)
+# - "branch" : la branche de la PR Dependabot à réparer
+#   (ex. dependabot/gradle/org.bouncycastle-bcpg-jdk15to18-1.87)
 on:
   workflow_dispatch:
+    inputs:
+      branch:
+        description: "Branche de la PR à réparer"
+        required: true
+        type: string
 
 jobs:
   fix:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+    env:
+      TARGET_BRANCH: ${{ inputs.branch }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: ${{ inputs.branch }}
 
       - uses: actions/setup-java@v6
         with:
@@ -31,5 +41,5 @@ jobs:
             echo "Aucun changement."
           else
             git commit -m "chore: update dependency verification metadata"
-            git push
+            git push origin "HEAD:$TARGET_BRANCH"
           fi
