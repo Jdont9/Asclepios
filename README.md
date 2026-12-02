@@ -27,10 +27,11 @@ AI assistance
 
 I use [Claude](https://claude.ai) (Anthropic's AI assistant) to write and update the code of this fork.
 
-Changes in this fork (4.8.0)
+Changes in this fork (4.8.1)
 --------------------------
 Asclépios AV (application id `fr.jd.asclepios`) is [my personal fork](https://github.com/Jdont9/Hypatia) of [MaintainTeam/Hypatia](https://github.com/MaintainTeam/Hypatia), itself a fork of the discontinued [Divested-Mobile/Hypatia](https://github.com/Divested-Mobile/Hypatia). Signed APKs are on the [Releases page](https://github.com/Jdont9/Hypatia/releases). Compared to upstream `stable` (3.18):
 
+- **Signature count fix (4.8.1):** the signature count on the home screen was cut off on the right (the last digit was missing). The text now shrinks automatically to fit its tile. Dependencies updated (Android Gradle Plugin 9.5.3, Kotlin coroutines 1.11.0, Guava 33.8.0, BouncyCastle 1.87, commons-io 2.22.0).
 - **Device audit and hardening (4.8.0, no extra battery use):**
   - *Device configuration check* (Settings → Protection, on by default, can be switched off): at the end of a full scan, reports a missing screen lock, USB or wireless debugging, developer options, unencrypted storage, a security patch older than 6 months and disabled private DNS, each with a button to the matching system setting. Findings you ignore stay ignored.
   - *Active sensitive services* (Settings → Protection): lists the third-party apps that really have an accessibility service, notification access, device admin, an enabled keyboard, the overlay right or the "install unknown apps" right switched on. The app risk analysis now also counts these (declared **and** enabled), which tips real banking trojans without flagging every app that merely declares the permission.

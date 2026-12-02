@@ -1,0 +1,1 @@
+4.8.1: fix truncated signature count on the home screen, updated dependencies (AGP 9.5.3, Kotlin coroutines 1.11, Guava 33.8, BouncyCastle 1.87, commons-io 2.22)

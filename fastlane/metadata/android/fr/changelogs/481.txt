@@ -1,0 +1,1 @@
+4.8.1 : correction du nombre de signatures tronqué sur l'écran d'accueil, dépendances mises à jour (AGP 9.5.3, coroutines 1.11, Guava 33.8, BouncyCastle 1.87, commons-io 2.22)

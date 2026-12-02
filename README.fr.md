@@ -25,10 +25,11 @@ Assistance par IA
 J'utilise [Claude](https://claude.ai) (l'assistant IA d'Anthropic) pour écrire et mettre à jour le code de ce fork.
 
 <a id="modifications-de-ce-fork-453"></a>
-Modifications de ce fork (4.8.0)
+Modifications de ce fork (4.8.1)
 ------------------------------
 Asclépios AV (identifiant d'application `fr.jd.asclepios`) est [mon fork personnel](https://github.com/Jdont9/Hypatia) de [MaintainTeam/Hypatia](https://github.com/MaintainTeam/Hypatia), lui-même un fork de l'application abandonnée [Divested-Mobile/Hypatia](https://github.com/Divested-Mobile/Hypatia). Les APK signés sont sur la [page des Releases](https://github.com/Jdont9/Hypatia/releases). Par rapport à la branche `stable` d'origine (3.18) :
 
+- **Correction du nombre de signatures (4.8.1) :** le nombre de signatures de l'écran d'accueil était coupé à droite (le dernier chiffre manquait). Le texte se réduit maintenant automatiquement pour tenir dans sa tuile. Dépendances mises à jour (Android Gradle Plugin 9.5.3, coroutines Kotlin 1.11.0, Guava 33.8.0, BouncyCastle 1.87, commons-io 2.22.0).
 - **Audit de l'appareil et durcissement (4.8.0, sans consommation de batterie supplémentaire) :**
   - *Vérification de la configuration de l'appareil* (Paramètres → Protection, activée par défaut, désactivable) : à la fin d'une analyse complète, signale l'absence de verrouillage d'écran, le débogage USB ou sans fil, les options pour les développeurs, un stockage non chiffré, un correctif de sécurité de plus de 6 mois et un DNS privé désactivé, chacun avec un bouton vers le réglage système correspondant. Ce que vous ignorez reste ignoré.
   - *Services sensibles actifs* (Paramètres → Protection) : liste les applications tierces qui ont réellement activé un service d'accessibilité, l'accès aux notifications, l'administration de l'appareil, un clavier, l'affichage par-dessus ou l'installation d'applications inconnues. L'analyse du risque des applications compte aussi ces éléments (déclarés **et** activés), ce qui fait basculer les vrais trojans bancaires sans signaler toute application qui déclare simplement la permission.
