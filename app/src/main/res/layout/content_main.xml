@@ -191,7 +191,11 @@
                             android:textColor="@color/textPrimary"
                             android:textSize="28sp"
                             android:textStyle="bold"
-                            android:maxLines="1" />
+                            android:maxLines="1"
+                            android:autoSizeTextType="uniform"
+                            android:autoSizeMinTextSize="16sp"
+                            android:autoSizeMaxTextSize="28sp"
+                            android:autoSizeStepGranularity="1sp" />
 
                         <TextView
                             android:layout_width="match_parent"
