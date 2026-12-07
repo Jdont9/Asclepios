@@ -1,0 +1,1 @@
+4.8.2: O monitor de APK ignora arquivos de download do Android com prefixo .pending-, evitando notificações prematuras. A verificação antivírus em tempo real não foi alterada.

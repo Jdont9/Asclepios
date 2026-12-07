@@ -1,0 +1,1 @@
+4.8.2: Sledování APK přeskočí rozpracované soubory Androidu s předponou .pending-, aby neupozorňovalo předčasně. Antivirová kontrola v reálném čase zůstává beze změny.

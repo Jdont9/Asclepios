@@ -1,0 +1,1 @@
+4.8.2: La vigilancia de APK omite los archivos de Android en curso que empiezan por .pending- para evitar avisos prematuros. El análisis antivirus en tiempo real no cambia.

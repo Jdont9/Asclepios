@@ -1,6 +1,6 @@
 > [!WARNING]
 > ### Ceci est un fork de l'application [originale](https://github.com/Divested-Mobile/Hypatia) (abandonnée) de DivestOS.
-> ### Ce dépôt ([Jdont9/Hypatia](https://github.com/Jdont9/Hypatia)) est **Asclépios AV**, mon fork personnel de [MaintainTeam/Hypatia](https://github.com/MaintainTeam/Hypatia), voir [Modifications de ce fork](#modifications-de-ce-fork-471).
+> ### Ce dépôt ([Jdont9/Hypatia](https://github.com/Jdont9/Hypatia)) est **Asclépios AV**, mon fork personnel de [MaintainTeam/Hypatia](https://github.com/MaintainTeam/Hypatia), voir [Modifications de ce fork](#modifications-de-ce-fork-481).
 
 ![Bannière](./fastlane/metadata/android/en-US/images/featureGraphic.png)
 
@@ -12,23 +12,24 @@ Vue d'ensemble
 --------------
 Asclépios AV est un fork d'Hypatia, le premier scanner de logiciels malveillants FOSS (logiciel libre) au monde pour Android. Il est propulsé par des bases de données de signatures de style ClamAV.
 
-[<img src="https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroid.png"
-     alt="Hypatia d'origine sur IzzyOnDroid"
-     height="80">](https://apt.izzysoft.de/packages/org.maintainteam.hypatia/)
-[<img src="https://hosted.weblate.org/widget/maintainteam/hypatia/287x66-grey.png"
-     alt="État des traductions (Hypatia d'origine)"
-     height="66">](https://hosted.weblate.org/projects/maintainteam/hypatia/)
+[<img src="./graphics/translation-status.png"
+     alt="État des traductions : 323 chaînes, 28 langues, 100 % traduit"
+     height="66">](./app/src/main/res)
+
+Autres langues : [English](README.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md)
 
 Assistance par IA
 -----------------
 
-J'utilise [Claude](https://claude.ai) (l'assistant IA d'Anthropic) pour écrire et mettre à jour le code de ce fork.
+J'utilise [Claude](https://claude.ai) (l'assistant IA d'Anthropic) pour écrire et mettre à jour le code de ce fork, ainsi que pour traduire ses chaînes et ses fichiers README. Les traductions faites ainsi n'ont pas forcément été relues par des locuteurs natifs : les corrections sont les bienvenues.
 
-<a id="modifications-de-ce-fork-453"></a>
-Modifications de ce fork (4.8.1)
+
+Modifications de ce fork (4.8.2)
 ------------------------------
 Asclépios AV (identifiant d'application `fr.jd.asclepios`) est [mon fork personnel](https://github.com/Jdont9/Hypatia) de [MaintainTeam/Hypatia](https://github.com/MaintainTeam/Hypatia), lui-même un fork de l'application abandonnée [Divested-Mobile/Hypatia](https://github.com/Divested-Mobile/Hypatia). Les APK signés sont sur la [page des Releases](https://github.com/Jdont9/Hypatia/releases). Par rapport à la branche `stable` d'origine (3.18) :
 
+- **Traductions (toutes les langues complètes) :** toutes les chaînes de l'application sont maintenant traduites dans les 27 langues (afrikaans, arabe, bulgare, chinois simplifié et traditionnel, croate, tchèque, estonien, finnois, français, galicien, allemand, grec, hébreu, indonésien, italien, japonais, polonais, portugais et portugais du Brésil, roumain, russe, slovaque, espagnol, tamoul, turc, ukrainien), au lieu de 80 à 95 chaînes sur 323 pour la plupart. Le badge des traductions est maintenant généré depuis ce dépôt (`graphics/translation-status.png`) au lieu du projet Weblate de l'Hypatia d'origine, et le badge IzzyOnDroid (Hypatia d'origine) a été retiré. Le README existe en français, allemand, espagnol, italien, polonais et turc, et reste synchronisé avec le README anglais.
+- **Téléchargements temporaires (4.8.2) :** la surveillance des APK ignore les fichiers Android commençant par `.pending-` pendant le téléchargement, ce qui évite les notifications d'audit APK prématurées. Le fichier final reste éligible à l'audit lors d'un événement de fichier ; l'analyse antivirus en temps réel reste inchangée. Les fichiers se terminant par `.part` ou `.crdownload` ne sont pas non plus considérés comme des APK installables.
 - **Correction du nombre de signatures (4.8.1) :** le nombre de signatures de l'écran d'accueil était coupé à droite (le dernier chiffre manquait). Le texte se réduit maintenant automatiquement pour tenir dans sa tuile. Dépendances mises à jour (Android Gradle Plugin 9.5.3, coroutines Kotlin 1.11.0, Guava 33.8.0, BouncyCastle 1.87, commons-io 2.22.0).
 - **Audit de l'appareil et durcissement (4.8.0, sans consommation de batterie supplémentaire) :**
   - *Vérification de la configuration de l'appareil* (Paramètres → Protection, activée par défaut, désactivable) : à la fin d'une analyse complète, signale l'absence de verrouillage d'écran, le débogage USB ou sans fil, les options pour les développeurs, un stockage non chiffré, un correctif de sécurité de plus de 6 mois et un DNS privé désactivé, chacun avec un bouton vers le réglage système correspondant. Ce que vous ignorez reste ignoré.

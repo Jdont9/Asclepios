@@ -1,0 +1,1 @@
+4.8.2: Monitorowanie APK pomija pobierane pliki Androida zaczynające się od .pending-, aby uniknąć przedwczesnych powiadomień. Skanowanie antywirusowe w czasie rzeczywistym pozostaje bez zmian.

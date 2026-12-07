@@ -1,0 +1,1 @@
+4.8.2 : la surveillance APK ignore les fichiers Android commençant par .pending- pour éviter les notifications prématurées. L’analyse antivirus en temps réel reste inchangée.

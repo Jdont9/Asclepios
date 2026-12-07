@@ -1,0 +1,1 @@
+4.8.2: Die APK-Überwachung überspringt unvollständige Android-Dateien mit dem Präfix .pending- und vermeidet so vorzeitige Meldungen. Der Echtzeit-Malwarescan bleibt unverändert.

@@ -1,6 +1,6 @@
 > [!WARNING]
 > ### This is a fork of the [original](https://github.com/Divested-Mobile/Hypatia) (and discontinued) app from DivestOS.
-> ### This repository ([Jdont9/Hypatia](https://github.com/Jdont9/Hypatia)) is **Asclépios AV**, my personal fork of [MaintainTeam/Hypatia](https://github.com/MaintainTeam/Hypatia), see [Changes in this fork](#changes-in-this-fork-471).
+> ### This repository ([Jdont9/Hypatia](https://github.com/Jdont9/Hypatia)) is **Asclépios AV**, my personal fork of [MaintainTeam/Hypatia](https://github.com/MaintainTeam/Hypatia), see [Changes in this fork](#changes-in-this-fork-481).
 
 ![Banner](./fastlane/metadata/android/en-US/images/featureGraphic.png)
 
@@ -15,22 +15,23 @@ Asclépios AV is a fork of Hypatia, the world's first FOSS malware scanner for A
 <!-- [<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png"
      alt="Get it on F-Droid"
      height="80">](https://f-droid.org/packages/us.spotco.malwarescanner/) -->
-[<img src="https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroid.png"
-     alt="Get the original Hypatia on IzzyOnDroid"
-     height="80">](https://apt.izzysoft.de/packages/org.maintainteam.hypatia/)
-[<img src="https://hosted.weblate.org/widget/maintainteam/hypatia/287x66-grey.png"
-     alt="Translation status (original Hypatia)"
-     height="66">](https://hosted.weblate.org/projects/maintainteam/hypatia/)
+[<img src="./graphics/translation-status.png"
+     alt="Translation status: 323 strings, 28 languages, 100% translated"
+     height="66">](./app/src/main/res)
+
+Other languages: [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md)
 
 AI assistance
 -------------
 
-I use [Claude](https://claude.ai) (Anthropic's AI assistant) to write and update the code of this fork.
+I use [Claude](https://claude.ai) (Anthropic's AI assistant) to write and update the code of this fork, and to translate its strings and README files. Translations written this way may not have been reviewed by native speakers: corrections are welcome.
 
-Changes in this fork (4.8.1)
+Changes in this fork (4.8.2)
 --------------------------
 Asclépios AV (application id `fr.jd.asclepios`) is [my personal fork](https://github.com/Jdont9/Hypatia) of [MaintainTeam/Hypatia](https://github.com/MaintainTeam/Hypatia), itself a fork of the discontinued [Divested-Mobile/Hypatia](https://github.com/Divested-Mobile/Hypatia). Signed APKs are on the [Releases page](https://github.com/Jdont9/Hypatia/releases). Compared to upstream `stable` (3.18):
 
+- **Translations (all languages complete):** every string of the app is now translated in all 27 languages (Afrikaans, Arabic, Bulgarian, Chinese Simplified and Traditional, Croatian, Czech, Estonian, Finnish, French, Galician, German, Greek, Hebrew, Indonesian, Italian, Japanese, Polish, Portuguese and Brazilian Portuguese, Romanian, Russian, Slovak, Spanish, Tamil, Turkish, Ukrainian), instead of 80 to 95 of the 323 strings for most of them. The translation badge is now generated from this repository (`graphics/translation-status.png`) instead of the Weblate project of the original Hypatia, and the IzzyOnDroid badge (original Hypatia) was removed. The README is available in French, German, Spanish, Italian, Polish and Turkish and kept in sync with this one.
+- **Temporary downloads (4.8.2):** the downloaded APK watcher skips Android's `.pending-` files while a download is in progress, avoiding premature APK audit notifications. The final file remains eligible for the audit when a file event is received; realtime malware scanning is unchanged. Files ending in `.part` or `.crdownload` are not treated as installable APKs either.
 - **Signature count fix (4.8.1):** the signature count on the home screen was cut off on the right (the last digit was missing). The text now shrinks automatically to fit its tile. Dependencies updated (Android Gradle Plugin 9.5.3, Kotlin coroutines 1.11.0, Guava 33.8.0, BouncyCastle 1.87, commons-io 2.22.0).
 - **Device audit and hardening (4.8.0, no extra battery use):**
   - *Device configuration check* (Settings → Protection, on by default, can be switched off): at the end of a full scan, reports a missing screen lock, USB or wireless debugging, developer options, unencrypted storage, a security patch older than 6 months and disabled private DNS, each with a button to the matching system setting. Findings you ignore stay ignored.
