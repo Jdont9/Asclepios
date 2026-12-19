@@ -223,7 +223,24 @@
     <string name="nsrl_removed">Списъкът NSRL е премахнат</string>
     <string name="nsrl_import_empty">В този файл не е намерен SHA-256</string>
     <string name="nsrl_imported_truncated">Импортирани отпечатъци: %d (списъкът е съкратен до лимита)</string>
-    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Hypatia#import-the-nsrl-whitelist-optional</string>
+    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Asclepios/blob/stable/README.md#import-the-nsrl-whitelist-optional</string>
+
+    <string name="nsrl_online_toggle">Онлайн проверка в NSRL</string>
+    <string name="nsrl_online_toggle_sub">Пита HashScanner дали открит файл е известен в NSRL на NIST</string>
+    <string name="nsrl_online_key_title">API ключ на HashScanner</string>
+    <string name="nsrl_online_key_none">Не е зададен</string>
+    <string name="nsrl_online_key_message">По избор. Създайте безплатен акаунт в hashscanner.com, за да получите ключ. Съхранява се криптиран на това устройство и се използва само за тази проверка.</string>
+    <string name="nsrl_online_consent">Когато бъде открит файл, неговият SHA-256 отпечатък (никога самият файл) се изпраща през https до api.hashscanner.com, който вижда вашия IP адрес и ключ. Нищо не се изпраща, докато нищо не е открито. Съвпадението означава само, че файлът е каталогизиран в NSRL, а не че е безопасен: откритието остава в списъка с бележка.</string>
+    <string name="nsrl_online_needs_key">Първо въведете API ключа на HashScanner</string>
+    <string name="nsrl_online_test">Тест</string>
+    <string name="nsrl_online_test_ok">Ключът е приет</string>
+    <string name="nsrl_online_test_401">Невалиден API ключ</string>
+    <string name="nsrl_online_test_403">Абонаментът за HashScanner е неактивен</string>
+    <string name="nsrl_online_test_429">Достигнат е лимитът на заявки или месечната квота</string>
+    <string name="nsrl_online_test_net">HashScanner не може да бъде достигнат</string>
+    <string name="nsrl_online_save_failed">Ключът не можа да бъде съхранен сигурно</string>
+    <string name="threat_reason_nsrl">Известен в NSRL на NIST: %s. Това не означава, че е безопасен: проверете, преди да изтриете или игнорирате.</string>
+    <string name="notification_nsrl">Известен в NSRL на NIST: %s</string>
     <string name="menu_scan_folder">Сканиране на папка…</string>
     <string name="menu_scan_file">Сканиране на файл…</string>
     <string name="scan_pick_folder">Сканиране на папка: %1$s</string>

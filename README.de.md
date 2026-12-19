@@ -1,6 +1,6 @@
 > [!WARNING]
 > ### Dies ist ein Fork der [ursprünglichen](https://github.com/Divested-Mobile/Hypatia) (eingestellten) App von DivestOS.
-> ### Dieses Repository ([Jdont9/Hypatia](https://github.com/Jdont9/Hypatia)) ist **Asclépios AV**, mein persönlicher Fork von [MaintainTeam/Hypatia](https://github.com/MaintainTeam/Hypatia), siehe [Änderungen in diesem Fork](#changes).
+> ### Dieses Repository ([Jdont9/Hypatia](https://github.com/Jdont9/Hypatia)) ist **Asclépios AV**, mein persönlicher Fork von [MaintainTeam/Hypatia](https://github.com/MaintainTeam/Hypatia), siehe [Änderungen in diesem Fork](#%C3%A4nderungen-in-diesem-fork-490).
 
 ![Banner](./fastlane/metadata/android/en-US/images/featureGraphic.png)
 
@@ -27,11 +27,12 @@ KI-Unterstützung
 Ich nutze [Claude](https://claude.ai) (den KI-Assistenten von Anthropic), um den Code dieses Forks zu schreiben und zu aktualisieren sowie um seine Zeichenketten und README-Dateien zu übersetzen. So erstellte Übersetzungen wurden möglicherweise nicht von Muttersprachlern geprüft: Korrekturen sind willkommen.
 
 <a id="changes"></a>
-Änderungen in diesem Fork (4.8.2)
+Änderungen in diesem Fork (4.9.0)
 ---------------------------------
 Asclépios AV (Anwendungs-ID `fr.jd.asclepios`) ist [mein persönlicher Fork](https://github.com/Jdont9/Hypatia) von [MaintainTeam/Hypatia](https://github.com/MaintainTeam/Hypatia), das selbst ein Fork der eingestellten App [Divested-Mobile/Hypatia](https://github.com/Divested-Mobile/Hypatia) ist. Signierte APKs gibt es auf der [Releases-Seite](https://github.com/Jdont9/Hypatia/releases). Im Vergleich zum Upstream-`stable` (3.18):
 
 - **Übersetzungen (alle Sprachen vollständig):** Alle Zeichenketten der App sind jetzt in allen 27 Sprachen übersetzt (Afrikaans, Arabisch, Bulgarisch, Chinesisch vereinfacht und traditionell, Kroatisch, Tschechisch, Estnisch, Finnisch, Französisch, Galicisch, Deutsch, Griechisch, Hebräisch, Indonesisch, Italienisch, Japanisch, Polnisch, Portugiesisch und brasilianisches Portugiesisch, Rumänisch, Russisch, Slowakisch, Spanisch, Tamil, Türkisch, Ukrainisch), statt bei den meisten nur 80 bis 95 von 323. Das Übersetzungs-Badge wird jetzt aus diesem Repository erzeugt (`graphics/translation-status.png`) statt aus dem Weblate-Projekt des ursprünglichen Hypatia, und das IzzyOnDroid-Badge (ursprüngliches Hypatia) wurde entfernt. Die README gibt es auf Französisch, Deutsch, Spanisch, Italienisch, Polnisch und Türkisch; sie wird mit der englischen synchron gehalten.
+- **Online-NSRL-Abfrage (4.9.0, optional, standardmäßig aus, kein zusätzlicher Akkuverbrauch):** Einstellungen → Erweitert → *NSRL-Online-Abfrage* fragt die [HashScanner](https://www.hashscanner.com/api)-API, ob eine soeben erkannte Datei im NSRL des NIST verzeichnet ist (über 1,5 Milliarden bekannte Datei-Hashes), ohne dass etwas importiert werden muss. Dafür ist Ihr eigener HashScanner-API-Schlüssel nötig (ein kostenloses Konto genügt); er wird mit dem Android Keystore verschlüsselt gespeichert, und eine Schaltfläche *Testen* prüft ihn. Nur der SHA-256 einer Datei, die die Signaturdatenbanken gerade gemeldet haben, wird per https gesendet (nie die Datei, und gar nichts, solange nichts erkannt wird). Antworten werden für spätere Scans auf dem Gerät zwischengespeichert, ein 429 (Ratenlimit oder Monatskontingent) pausiert die Abfragen eine Weile, und die Tor/Orbot-Einstellung wird beachtet. Ein Treffer setzt die Datei **nicht** auf die Whitelist, denn der NSRL sagt nur „verzeichnet“, nicht „sicher“: Die Erkennung bleibt in der Liste und in der Benachrichtigung, mit der Zeile „Im NSRL des NIST bekannt: …“ als Entscheidungshilfe. Außerdem korrigiert: der NSRL-Tutorial-Link in der App, der das Tutorial nicht öffnete.
 - **Temporäre Downloads (4.8.2):** Die APK-Überwachung überspringt Android-Dateien mit dem Präfix `.pending-` während des Downloads und vermeidet so verfrühte APK-Prüfmeldungen. Die endgültige Datei bleibt bei einem Dateiereignis für die Prüfung geeignet; der Echtzeit-Malwarescan bleibt unverändert. Dateien mit der Endung `.part` oder `.crdownload` gelten ebenfalls nicht als installierbare APKs.
 - **Korrektur der Signaturanzahl (4.8.1):** Die Signaturanzahl auf dem Startbildschirm war rechts abgeschnitten (die letzte Ziffer fehlte). Der Text wird nun automatisch verkleinert, damit er in seine Kachel passt. Abhängigkeiten aktualisiert (Android Gradle Plugin 9.5.3, Kotlin coroutines 1.11.0, Guava 33.8.0, BouncyCastle 1.87, commons-io 2.22.0).
 - **Geräteprüfung und Härtung (4.8.0, kein zusätzlicher Akkuverbrauch):**
@@ -104,6 +105,8 @@ Die [NSRL](https://www.nist.gov/itl/ssd/software-quality-group/national-software
 
 Jede Textdatei mit hexadezimalen Hashes aus 64 Zeichen funktioniert (einfache Listen, CSV, Exporte mit Anführungszeichen). Für eine eigene Liste verwenden Sie stattdessen **Einstellungen → Erweitert → Vertrauenswürdige Dateien → Importieren…**.
 
+**Online-Abfrage statt Import (4.9.0).** Wenn Sie keine Datei vorbereiten möchten, nutzen Sie stattdessen **Einstellungen → Erweitert → NSRL-Online-Abfrage**: Geben Sie einen [HashScanner](https://www.hashscanner.com/register)-API-Schlüssel ein (kostenloses Konto), tippen Sie auf **Testen**, lesen Sie den Datenschutzhinweis und schalten Sie die Option ein. Wird eine Datei erkannt, wird ihr SHA-256 (nie die Datei) per https an `api.hashscanner.com` gesendet, das Ihre IP-Adresse und Ihren Schlüssel sieht; sonst wird nichts gesendet. Jeder Tarif hat eigene Grenzen (siehe [deren Preise](https://www.hashscanner.com/pricing)); da nur Erkennungen abgefragt und Antworten zwischengespeichert werden, bleibt die Zahl der Anfragen gering. Anders als beim manuellen Import verbirgt ein Treffer die Erkennung nicht, er fügt ihr nur einen Hinweis hinzu.
+
 Funktionen
 ----------
 - Nahezu keine Auswirkungen auf den Akku: Sie werden keinerlei Auswirkungen auf den Akku bemerken
@@ -111,7 +114,7 @@ Funktionen
 - Speichereffizient: mit den standardmäßig aktivierten Datenbanken verbraucht sie weniger als 120 MB.
 - Regulärer Scan: erlaubt die Auswahl von /system, internem Speicher, externem Speicher und installierten Apps
 - Echtzeitscanner: erkennt Malware in Echtzeit beim Schreiben/Umbenennen im internen Speicher und scannt Apps bei Installation oder Update
-- Vollständig offline: Das Internet wird nur zum Herunterladen von Signaturdatenbanken verwendet, Dateien verlassen niemals Ihr Gerät
+- Standardmäßig vollständig offline: Das Internet wird nur zum Herunterladen von Signaturdatenbanken verwendet, Dateien verlassen niemals Ihr Gerät (die optionale, standardmäßig ausgeschaltete NSRL-Online-Abfrage sendet nur den SHA-256 einer soeben erkannten Datei, nie die Datei)
 - Optionale automatische Datenbank-Updates: einstellbare Häufigkeit (6 h bis einmal pro Woche) und Netzwerk (standardmäßig nur WLAN, mobile Daten optional), lädt nur, wenn der Server eine neuere Datei hat (HTTP 304)
 - Persistenz: startet automatisch nach Boot/Update neu
 - Winzige Codebasis: mit weniger als 1000 sloc kann sie sogar von jemandem mit grundlegenden Programmierkenntnissen geprüft werden
@@ -174,7 +177,7 @@ Berechtigungen
 --------------
 - `ACCESS_NETWORK_STATE`: Prüft, ob ein Netzwerk verfügbar ist, bevor Datenbanken aktualisiert werden.
 - `FOREGROUND_SERVICE` und `FOREGROUND_SERVICE_SPECIAL_USE`: Für das Scannen in Echtzeit.
-- `INTERNET`: Datenbanken herunterladen und aktualisieren.
+- `INTERNET`: Datenbanken herunterladen und aktualisieren sowie die optionale NSRL-Online-Abfrage.
 - `MANAGE_EXTERNAL_STORAGE`: Zum Lesen bösartiger Dateien beim Scannen und zum Löschen infizierter Dateien.
 - `WRITE_EXTERNAL_STORAGE` und `READ_EXTERNAL_STORAGE`: Zum Scannen und Entfernen infizierter Dateien unter älteren Android-Versionen.
 - `QUERY_ALL_PACKAGES`: Zum Scannen bösartiger Apps.
@@ -210,6 +213,7 @@ Danksagungen
 - Amnesty International für zusätzliche Datenbanken (CC BY 2.0)
 - Echap für zusätzliche Datenbanken (CC BY 4.0)
 - MalwareBazaar für zusätzliche Datenbanken (CC0)
+- HashScanner für die API der optionalen NSRL-Online-Abfrage
 - RecursiveFileObserver.java (GPL-3.0-or-later): Daniel Gultsch, ownCloud Inc., Bartek Przybylski
 - GPGDetachedSignatureVerifier.java (GPL-2.0-or-later): Federico Fissore, Arduino LLC
 - Petra Mirelli für das App-Banner/die Feature-Grafik und verschiedene Anpassungen.

@@ -227,7 +227,24 @@
     <string name="nsrl_removed">NSRL listesi kaldırıldı</string>
     <string name="nsrl_import_empty">Bu dosyada SHA-256 bulunamadı</string>
     <string name="nsrl_imported_truncated">%d parmak izi içe aktarıldı (liste sınırda kesildi)</string>
-    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Hypatia/blob/main/README.tr.md#nsrl</string>
+    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Asclepios/blob/stable/README.tr.md#nsrl-beyaz-listesini-i%C3%A7e-aktarma-iste%C4%9Fe-ba%C4%9Fl%C4%B1</string>
+
+    <string name="nsrl_online_toggle">Çevrimiçi NSRL sorgusu</string>
+    <string name="nsrl_online_toggle_sub">Algılanan bir dosyanın NIST NSRL\'de bilinip bilinmediğini HashScanner\'a sorar</string>
+    <string name="nsrl_online_key_title">HashScanner API anahtarı</string>
+    <string name="nsrl_online_key_none">Ayarlanmadı</string>
+    <string name="nsrl_online_key_message">İsteğe bağlı. Anahtar almak için hashscanner.com\'da ücretsiz bir hesap oluşturun. Anahtar bu cihazda şifrelenmiş olarak saklanır ve yalnızca bu sorgu için kullanılır.</string>
+    <string name="nsrl_online_consent">Bir dosya algılandığında SHA-256 parmak izi (dosyanın kendisi asla değil) https ile api.hashscanner.com\'a gönderilir; bu sunucu IP adresinizi ve anahtarınızı görür. Hiçbir şey algılanmadığı sürece hiçbir şey gönderilmez. Eşleşme yalnızca dosyanın NSRL\'de kayıtlı olduğu anlamına gelir, güvenli olduğu anlamına gelmez: algılama bir notla birlikte listede kalır.</string>
+    <string name="nsrl_online_needs_key">Önce HashScanner API anahtarınızı girin</string>
+    <string name="nsrl_online_test">Sına</string>
+    <string name="nsrl_online_test_ok">Anahtar kabul edildi</string>
+    <string name="nsrl_online_test_401">Geçersiz API anahtarı</string>
+    <string name="nsrl_online_test_403">HashScanner aboneliği etkin değil</string>
+    <string name="nsrl_online_test_429">İstek sınırına veya aylık kotaya ulaşıldı</string>
+    <string name="nsrl_online_test_net">HashScanner\'a ulaşılamadı</string>
+    <string name="nsrl_online_save_failed">Anahtar güvenli biçimde saklanamadı</string>
+    <string name="threat_reason_nsrl">NIST NSRL\'de biliniyor: %s. Bu, güvenli olduğu anlamına gelmez: silmeden veya yok saymadan önce kontrol edin.</string>
+    <string name="notification_nsrl">NIST NSRL\'de biliniyor: %s</string>
     <string name="menu_scan_folder">Bir klasörü tara…</string>
     <string name="menu_scan_file">Bir dosyayı tara…</string>
     <string name="scan_pick_folder">Klasör taranıyor: %1$s</string>

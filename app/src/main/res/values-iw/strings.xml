@@ -223,7 +223,24 @@
     <string name="nsrl_removed">רשימת NSRL הוסרה</string>
     <string name="nsrl_import_empty">לא נמצא SHA-256 בקובץ זה</string>
     <string name="nsrl_imported_truncated">%d טביעות אצבע יובאו (הרשימה נחתכה במגבלה)</string>
-    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Hypatia#import-the-nsrl-whitelist-optional</string>
+    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Asclepios/blob/stable/README.md#import-the-nsrl-whitelist-optional</string>
+
+    <string name="nsrl_online_toggle">חיפוש NSRL מקוון</string>
+    <string name="nsrl_online_toggle_sub">שואל את HashScanner אם קובץ שזוהה מוכר ב-NSRL של NIST</string>
+    <string name="nsrl_online_key_title">מפתח API של HashScanner</string>
+    <string name="nsrl_online_key_none">לא הוגדר</string>
+    <string name="nsrl_online_key_message">אופציונלי. צרו חשבון חינמי ב-hashscanner.com כדי לקבל מפתח. הוא נשמר מוצפן במכשיר זה ומשמש רק לחיפוש הזה.</string>
+    <string name="nsrl_online_consent">כשמזוהה קובץ, טביעת האצבע SHA-256 שלו (לעולם לא הקובץ עצמו) נשלחת ב-https אל api.hashscanner.com, שרואה את כתובת ה-IP והמפתח שלכם. דבר אינו נשלח כל עוד לא זוהה דבר. התאמה פירושה רק שהקובץ רשום ב-NSRL, לא שהוא בטוח: הזיהוי נשאר ברשימה עם הערה.</string>
+    <string name="nsrl_online_needs_key">הזינו תחילה את מפתח ה-API של HashScanner</string>
+    <string name="nsrl_online_test">בדיקה</string>
+    <string name="nsrl_online_test_ok">המפתח התקבל</string>
+    <string name="nsrl_online_test_401">מפתח API לא תקין</string>
+    <string name="nsrl_online_test_403">המנוי ל-HashScanner אינו פעיל</string>
+    <string name="nsrl_online_test_429">הגעתם למגבלת הבקשות או למכסה החודשית</string>
+    <string name="nsrl_online_test_net">לא ניתן להגיע ל-HashScanner</string>
+    <string name="nsrl_online_save_failed">לא ניתן לשמור את המפתח באופן מאובטח</string>
+    <string name="threat_reason_nsrl">מוכר ב-NSRL של NIST: %s. זה לא הופך אותו לבטוח: בדקו לפני מחיקה או התעלמות.</string>
+    <string name="notification_nsrl">מוכר ב-NSRL של NIST: %s</string>
     <string name="menu_scan_folder">סריקת תיקייה…</string>
     <string name="menu_scan_file">סריקת קובץ…</string>
     <string name="scan_pick_folder">סורק תיקייה: %1$s</string>

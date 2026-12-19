@@ -1,0 +1,1 @@
+4.9.0 : nouvelle recherche NSRL en ligne optionnelle (clé API HashScanner requise, désactivée par défaut) : seul le SHA-256 d’un fichier qui vient d’être détecté est envoyé, et une correspondance ajoute une note sans masquer la détection. Lien du tutoriel NSRL corrigé.

@@ -224,7 +224,24 @@
     <string name="nsrl_removed">NSRL 清單已移除</string>
     <string name="nsrl_import_empty">在此檔案中找不到 SHA-256</string>
     <string name="nsrl_imported_truncated">已匯入 %d 個指紋（清單已依上限截斷）</string>
-    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Hypatia#import-the-nsrl-whitelist-optional</string>
+    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Asclepios/blob/stable/README.md#import-the-nsrl-whitelist-optional</string>
+
+    <string name="nsrl_online_toggle">NSRL 線上查詢</string>
+    <string name="nsrl_online_toggle_sub">向 HashScanner 查詢偵測到的檔案是否已收錄於 NIST NSRL</string>
+    <string name="nsrl_online_key_title">HashScanner API 金鑰</string>
+    <string name="nsrl_online_key_none">未設定</string>
+    <string name="nsrl_online_key_message">選用。在 hashscanner.com 免費註冊帳號即可取得金鑰。金鑰會加密儲存在此裝置上，僅用於此查詢。</string>
+    <string name="nsrl_online_consent">偵測到檔案時，其 SHA-256 指紋（絕不是檔案本身）會透過 https 傳送到 api.hashscanner.com，對方可看到你的 IP 位址和金鑰。未偵測到任何內容時不會傳送任何資料。比對相符僅表示該檔案已收錄於 NSRL，並不代表安全：該偵測仍會保留在清單中，並附上備註。</string>
+    <string name="nsrl_online_needs_key">請先輸入你的 HashScanner API 金鑰</string>
+    <string name="nsrl_online_test">測試</string>
+    <string name="nsrl_online_test_ok">金鑰已接受</string>
+    <string name="nsrl_online_test_401">API 金鑰無效</string>
+    <string name="nsrl_online_test_403">HashScanner 訂閱未生效</string>
+    <string name="nsrl_online_test_429">已達到請求頻率限制或每月配額</string>
+    <string name="nsrl_online_test_net">無法連線到 HashScanner</string>
+    <string name="nsrl_online_save_failed">無法安全地儲存金鑰</string>
+    <string name="threat_reason_nsrl">已收錄於 NIST NSRL：%s。這並不代表安全：刪除或忽略前請先確認。</string>
+    <string name="notification_nsrl">已收錄於 NIST NSRL：%s</string>
     <string name="menu_scan_folder">掃描資料夾…</string>
     <string name="menu_scan_file">掃描檔案…</string>
     <string name="scan_pick_folder">正在掃描資料夾：%1$s</string>

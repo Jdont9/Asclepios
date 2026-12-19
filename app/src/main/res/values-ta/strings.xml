@@ -223,7 +223,24 @@
     <string name="nsrl_removed">NSRL பட்டியல் நீக்கப்பட்டது</string>
     <string name="nsrl_import_empty">இந்தக் கோப்பில் SHA-256 எதுவும் கிடைக்கவில்லை</string>
     <string name="nsrl_imported_truncated">%d கைரேகைகள் இறக்குமதி செய்யப்பட்டன (பட்டியல் வரம்பில் வெட்டப்பட்டது)</string>
-    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Hypatia#import-the-nsrl-whitelist-optional</string>
+    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Asclepios/blob/stable/README.md#import-the-nsrl-whitelist-optional</string>
+
+    <string name="nsrl_online_toggle">NSRL ஆன்லைன் தேடல்</string>
+    <string name="nsrl_online_toggle_sub">கண்டறியப்பட்ட கோப்பு NIST NSRL-இல் அறியப்பட்டதா என்று HashScanner-இடம் கேட்கிறது</string>
+    <string name="nsrl_online_key_title">HashScanner API விசை</string>
+    <string name="nsrl_online_key_none">அமைக்கப்படவில்லை</string>
+    <string name="nsrl_online_key_message">விருப்பத்திற்குரியது. விசையைப் பெற hashscanner.com-இல் இலவசக் கணக்கை உருவாக்குங்கள். அது இந்தச் சாதனத்தில் மறையாக்கப்பட்டுச் சேமிக்கப்படும்; இந்தத் தேடலுக்கு மட்டுமே பயன்படும்.</string>
+    <string name="nsrl_online_consent">ஒரு கோப்பு கண்டறியப்படும்போது அதன் SHA-256 கைரேகை (கோப்பு ஒருபோதும் அல்ல) https வழியாக api.hashscanner.com-க்கு அனுப்பப்படும்; அது உங்கள் IP முகவரியையும் விசையையும் காணும். எதுவும் கண்டறியப்படாதவரை எதுவும் அனுப்பப்படாது. பொருத்தம் என்பது கோப்பு NSRL-இல் பட்டியலிடப்பட்டுள்ளது என்பதையே குறிக்கும், பாதுகாப்பானது என்பதை அல்ல: கண்டறிதல் குறிப்புடன் பட்டியலில் இருக்கும்.</string>
+    <string name="nsrl_online_needs_key">முதலில் உங்கள் HashScanner API விசையை உள்ளிடுங்கள்</string>
+    <string name="nsrl_online_test">சோதி</string>
+    <string name="nsrl_online_test_ok">விசை ஏற்கப்பட்டது</string>
+    <string name="nsrl_online_test_401">தவறான API விசை</string>
+    <string name="nsrl_online_test_403">HashScanner சந்தா செயலில் இல்லை</string>
+    <string name="nsrl_online_test_429">கோரிக்கை வரம்பு அல்லது மாதாந்திர ஒதுக்கீடு எட்டப்பட்டது</string>
+    <string name="nsrl_online_test_net">HashScanner-ஐ அடைய முடியவில்லை</string>
+    <string name="nsrl_online_save_failed">விசையைப் பாதுகாப்பாகச் சேமிக்க முடியவில்லை</string>
+    <string name="threat_reason_nsrl">NIST NSRL-இல் அறியப்பட்டது: %s. அதனால் அது பாதுகாப்பானது என்று பொருளல்ல: நீக்கும் அல்லது புறக்கணிக்கும் முன் சரிபாருங்கள்.</string>
+    <string name="notification_nsrl">NIST NSRL-இல் அறியப்பட்டது: %s</string>
     <string name="menu_scan_folder">கோப்புறையை ஸ்கேன் செய்…</string>
     <string name="menu_scan_file">கோப்பை ஸ்கேன் செய்…</string>
     <string name="scan_pick_folder">கோப்புறையை ஸ்கேன் செய்கிறது: %1$s</string>

@@ -231,7 +231,24 @@
     <string name="nsrl_removed">Список NSRL вилучено</string>
     <string name="nsrl_import_empty">У цьому файлі не знайдено SHA-256</string>
     <string name="nsrl_imported_truncated">Імпортовано відбитків: %d (список обрізано за лімітом)</string>
-    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Hypatia#import-the-nsrl-whitelist-optional</string>
+    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Asclepios/blob/stable/README.md#import-the-nsrl-whitelist-optional</string>
+
+    <string name="nsrl_online_toggle">Онлайн-перевірка NSRL</string>
+    <string name="nsrl_online_toggle_sub">Запитує HashScanner, чи відомий виявлений файл у NSRL (NIST)</string>
+    <string name="nsrl_online_key_title">API-ключ HashScanner</string>
+    <string name="nsrl_online_key_none">Не задано</string>
+    <string name="nsrl_online_key_message">Необов’язково. Створіть безкоштовний обліковий запис на hashscanner.com, щоб отримати ключ. Він зберігається на пристрої в зашифрованому вигляді й використовується лише для цієї перевірки.</string>
+    <string name="nsrl_online_consent">Коли файл виявлено, його відбиток SHA-256 (але не сам файл) надсилається через https на api.hashscanner.com, який бачить вашу IP-адресу та ключ. Доки нічого не виявлено, нічого не надсилається. Збіг означає лише, що файл є в каталозі NSRL, а не що він безпечний: виявлення залишається в списку з приміткою.</string>
+    <string name="nsrl_online_needs_key">Спочатку введіть API-ключ HashScanner</string>
+    <string name="nsrl_online_test">Перевірити</string>
+    <string name="nsrl_online_test_ok">Ключ прийнято</string>
+    <string name="nsrl_online_test_401">Недійсний API-ключ</string>
+    <string name="nsrl_online_test_403">Підписка HashScanner неактивна</string>
+    <string name="nsrl_online_test_429">Досягнуто ліміту запитів або місячної квоти</string>
+    <string name="nsrl_online_test_net">Не вдалося зв’язатися з HashScanner</string>
+    <string name="nsrl_online_save_failed">Не вдалося надійно зберегти ключ</string>
+    <string name="threat_reason_nsrl">Відомий у NSRL (NIST): %s. Це не означає, що файл безпечний: перевірте, перш ніж видаляти чи ігнорувати.</string>
+    <string name="notification_nsrl">Відомий у NSRL (NIST): %s</string>
     <string name="menu_scan_folder">Сканувати теку…</string>
     <string name="menu_scan_file">Сканувати файл…</string>
     <string name="scan_pick_folder">Сканування теки: %1$s</string>

@@ -1,14 +1,14 @@
 Asclépios AV (`fr.jd.asclepios`): personal fork of MaintainTeam/Hypatia, see the README for the full list of changes.
 
 ## New Features
-- Device configuration check (optional, on by default): screen lock, USB and wireless debugging, developer options, encryption, security patch age, private DNS. Runs at the end of a full scan, no battery use.
-- Active sensitive services: list of the apps that really have accessibility, notification access, device admin, a keyboard, overlay or install rights switched on; also used by the app risk analysis.
-- Update watch: alert when an update gives an app new sensitive access (accessibility, admin, SMS, notifications, overlay, install).
-- New app risk criteria: debuggable build, built for Android before 8.0, explicit cleartext traffic.
-- Anti-rollback for the signed databases (signed manifest with a sequence number and the SHA-256 of each file).
+- Online NSRL lookup (optional, off by default, no extra battery use): Settings → Advanced → NSRL online lookup asks the HashScanner API whether a file that was just detected is cataloged in the NIST NSRL (1.5 billion+ known file hashes), with nothing to import.
+- Needs your own HashScanner API key (a free account is enough). The key is stored encrypted with the Android Keystore and a Test button checks it.
+- Only the SHA-256 of a file the signature databases have just flagged is sent over https (never the file, and nothing at all while nothing is detected). Answers are cached on the device, a rate limit or quota error (429) pauses the lookups for a while, and the Tor/Orbot setting is honoured.
+- A match does not whitelist the file (the NSRL says "cataloged", not "safe"): the detection stays in the list and in the notification, with a "Known to the NIST NSRL: ..." line.
 
-## Hardening
-- No backup or device transfer of the app data, https only (http:// only for .onion servers), screenshots blocked (switchable), anti-tapjacking on the threat list and its dialogs.
+## Fixes
+- The NSRL tutorial link in Settings → Advanced now opens the tutorial in the README (in French, German, Spanish, Italian, Polish and Turkish, English for the other languages). It pointed to the wrong repository.
 
 ## Notes
-- Needs the databases server to publish `hypatia-manifest.txt` for the anti-rollback check; servers without it keep working as before.
+- The README now says that the app is offline by default and describes this optional lookup; the privacy notice is also shown in the app before the option can be switched on.
+- Translations of the new strings are in all 27 languages and have not necessarily been reviewed by native speakers.

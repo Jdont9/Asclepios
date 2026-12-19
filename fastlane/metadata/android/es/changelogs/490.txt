@@ -1,0 +1,1 @@
+4.9.0: nueva consulta NSRL en línea opcional (requiere clave de API de HashScanner, desactivada por defecto): solo se envía el SHA-256 de un archivo recién detectado, y una coincidencia añade una nota sin ocultar la detección. Corregido el enlace del tutorial NSRL.

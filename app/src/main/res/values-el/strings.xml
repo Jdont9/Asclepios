@@ -223,7 +223,24 @@
     <string name="nsrl_removed">Η λίστα NSRL αφαιρέθηκε</string>
     <string name="nsrl_import_empty">Δεν βρέθηκε SHA-256 σε αυτό το αρχείο</string>
     <string name="nsrl_imported_truncated">Εισήχθησαν %d αποτυπώματα (η λίστα περικόπηκε στο όριο)</string>
-    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Hypatia#import-the-nsrl-whitelist-optional</string>
+    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Asclepios/blob/stable/README.md#import-the-nsrl-whitelist-optional</string>
+
+    <string name="nsrl_online_toggle">Διαδικτυακή αναζήτηση NSRL</string>
+    <string name="nsrl_online_toggle_sub">Ρωτά το HashScanner αν ένα εντοπισμένο αρχείο είναι γνωστό στο NSRL του NIST</string>
+    <string name="nsrl_online_key_title">Κλειδί API του HashScanner</string>
+    <string name="nsrl_online_key_none">Δεν έχει οριστεί</string>
+    <string name="nsrl_online_key_message">Προαιρετικό. Δημιουργήστε δωρεάν λογαριασμό στο hashscanner.com για να λάβετε κλειδί. Αποθηκεύεται κρυπτογραφημένο σε αυτή τη συσκευή και χρησιμοποιείται μόνο για αυτή την αναζήτηση.</string>
+    <string name="nsrl_online_consent">Όταν εντοπίζεται ένα αρχείο, το αποτύπωμα SHA-256 (ποτέ το ίδιο το αρχείο) στέλνεται μέσω https στο api.hashscanner.com, το οποίο βλέπει τη διεύθυνση IP και το κλειδί σας. Δεν στέλνεται τίποτα όσο δεν εντοπίζεται τίποτα. Μια αντιστοιχία σημαίνει μόνο ότι το αρχείο είναι καταχωρισμένο στο NSRL, όχι ότι είναι ασφαλές: ο εντοπισμός παραμένει στη λίστα, με σημείωση.</string>
+    <string name="nsrl_online_needs_key">Εισαγάγετε πρώτα το κλειδί API του HashScanner</string>
+    <string name="nsrl_online_test">Δοκιμή</string>
+    <string name="nsrl_online_test_ok">Το κλειδί έγινε δεκτό</string>
+    <string name="nsrl_online_test_401">Μη έγκυρο κλειδί API</string>
+    <string name="nsrl_online_test_403">Η συνδρομή HashScanner δεν είναι ενεργή</string>
+    <string name="nsrl_online_test_429">Συμπληρώθηκε το όριο αιτημάτων ή η μηνιαία ποσόστωση</string>
+    <string name="nsrl_online_test_net">Δεν ήταν δυνατή η επικοινωνία με το HashScanner</string>
+    <string name="nsrl_online_save_failed">Δεν ήταν δυνατή η ασφαλής αποθήκευση του κλειδιού</string>
+    <string name="threat_reason_nsrl">Γνωστό στο NSRL του NIST: %s. Αυτό δεν το κάνει ασφαλές: ελέγξτε πριν το διαγράψετε ή το αγνοήσετε.</string>
+    <string name="notification_nsrl">Γνωστό στο NSRL του NIST: %s</string>
     <string name="menu_scan_folder">Σάρωση φακέλου…</string>
     <string name="menu_scan_file">Σάρωση αρχείου…</string>
     <string name="scan_pick_folder">Σάρωση φακέλου: %1$s</string>

@@ -234,7 +234,24 @@
     <string name="nsrl_removed">Liste NSRL retirée</string>
     <string name="nsrl_import_empty">Aucun SHA-256 trouvé dans ce fichier</string>
     <string name="nsrl_imported_truncated">%d empreintes importées (la liste a été coupée à la limite)</string>
-    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Hypatia/blob/main/README.fr.md#importer-la-liste-blanche-nsrl-optionnel</string>
+    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Asclepios/blob/stable/README.fr.md#importer-la-liste-blanche-nsrl-optionnel</string>
+
+    <string name="nsrl_online_toggle">Recherche NSRL en ligne</string>
+    <string name="nsrl_online_toggle_sub">Demande à HashScanner si un fichier détecté est connu du NSRL du NIST</string>
+    <string name="nsrl_online_key_title">Clé API HashScanner</string>
+    <string name="nsrl_online_key_none">Non définie</string>
+    <string name="nsrl_online_key_message">Facultatif. Créez un compte gratuit sur hashscanner.com pour obtenir une clé. Elle est stockée chiffrée sur cet appareil et sert uniquement à cette recherche.</string>
+    <string name="nsrl_online_consent">Quand un fichier est détecté, son empreinte SHA-256 (jamais le fichier) est envoyée en https à api.hashscanner.com, qui voit votre adresse IP et votre clé. Rien n\'est envoyé tant que rien n\'est détecté. Une correspondance signifie seulement que le fichier est répertorié dans le NSRL, pas qu\'il est sûr : la détection reste dans la liste, avec une note.</string>
+    <string name="nsrl_online_needs_key">Saisissez d\'abord votre clé API HashScanner</string>
+    <string name="nsrl_online_test">Tester</string>
+    <string name="nsrl_online_test_ok">Clé acceptée</string>
+    <string name="nsrl_online_test_401">Clé API invalide</string>
+    <string name="nsrl_online_test_403">Abonnement HashScanner inactif</string>
+    <string name="nsrl_online_test_429">Limite de débit ou quota mensuel atteint</string>
+    <string name="nsrl_online_test_net">Impossible de joindre HashScanner</string>
+    <string name="nsrl_online_save_failed">Impossible de stocker la clé de façon sécurisée</string>
+    <string name="threat_reason_nsrl">Connu du NSRL du NIST : %s. Cela ne le rend pas sûr : vérifiez avant de supprimer ou d\'ignorer.</string>
+    <string name="notification_nsrl">Connu du NSRL du NIST : %s</string>
 
     <string name="menu_scan_folder">Analyser un dossier…</string>
     <string name="menu_scan_file">Analyser un fichier…</string>

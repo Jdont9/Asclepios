@@ -1,0 +1,1 @@
+4.9.0: new optional online NSRL lookup (HashScanner API key needed, off by default): only the SHA-256 of a file that was just detected is sent, and a match adds a note without hiding the detection. Fixed the NSRL tutorial link.

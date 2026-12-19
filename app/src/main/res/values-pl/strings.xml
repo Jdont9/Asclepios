@@ -223,7 +223,24 @@
     <string name="nsrl_removed">Usunięto listę NSRL</string>
     <string name="nsrl_import_empty">Nie znaleziono SHA-256 w tym pliku</string>
     <string name="nsrl_imported_truncated">Zaimportowano odcisków: %d (lista została obcięta do limitu)</string>
-    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Hypatia/blob/main/README.pl.md#nsrl</string>
+    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Asclepios/blob/stable/README.pl.md#import-bia%C5%82ej-listy-nsrl-opcjonalnie</string>
+
+    <string name="nsrl_online_toggle">Wyszukiwanie NSRL online</string>
+    <string name="nsrl_online_toggle_sub">Pyta HashScanner, czy wykryty plik jest znany w NSRL NIST</string>
+    <string name="nsrl_online_key_title">Klucz API HashScanner</string>
+    <string name="nsrl_online_key_none">Nie ustawiono</string>
+    <string name="nsrl_online_key_message">Opcjonalne. Załóż bezpłatne konto na hashscanner.com, aby otrzymać klucz. Jest przechowywany zaszyfrowany na tym urządzeniu i używany tylko do tego wyszukiwania.</string>
+    <string name="nsrl_online_consent">Gdy plik zostanie wykryty, jego skrót SHA-256 (nigdy sam plik) jest wysyłany przez https do api.hashscanner.com, który widzi Twój adres IP i klucz. Dopóki nic nie zostanie wykryte, nic nie jest wysyłane. Dopasowanie oznacza tylko, że plik jest skatalogowany w NSRL, a nie że jest bezpieczny: wykrycie pozostaje na liście z adnotacją.</string>
+    <string name="nsrl_online_needs_key">Najpierw wpisz swój klucz API HashScanner</string>
+    <string name="nsrl_online_test">Testuj</string>
+    <string name="nsrl_online_test_ok">Klucz zaakceptowany</string>
+    <string name="nsrl_online_test_401">Nieprawidłowy klucz API</string>
+    <string name="nsrl_online_test_403">Subskrypcja HashScanner nieaktywna</string>
+    <string name="nsrl_online_test_429">Osiągnięto limit żądań lub miesięczny limit</string>
+    <string name="nsrl_online_test_net">Nie można połączyć się z HashScanner</string>
+    <string name="nsrl_online_save_failed">Nie udało się bezpiecznie zapisać klucza</string>
+    <string name="threat_reason_nsrl">Znany w NSRL NIST: %s. To nie oznacza, że jest bezpieczny: sprawdź przed usunięciem lub zignorowaniem.</string>
+    <string name="notification_nsrl">Znany w NSRL NIST: %s</string>
     <string name="menu_scan_folder">Skanuj folder…</string>
     <string name="menu_scan_file">Skanuj plik…</string>
     <string name="scan_pick_folder">Skanowanie folderu: %1$s</string>

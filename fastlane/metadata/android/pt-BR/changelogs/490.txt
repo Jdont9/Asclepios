@@ -1,0 +1,1 @@
+4.9.0: nova consulta NSRL online opcional (requer chave de API do HashScanner, desativada por padrão): só o SHA-256 de um arquivo recém-detectado é enviado, e uma correspondência adiciona uma observação sem ocultar a detecção. Corrigido o link do tutorial NSRL.

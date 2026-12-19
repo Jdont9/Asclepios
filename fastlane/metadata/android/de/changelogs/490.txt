@@ -1,0 +1,1 @@
+4.9.0: neue optionale NSRL-Online-Abfrage (HashScanner-API-Schlüssel nötig, standardmäßig aus): Gesendet wird nur der SHA-256 einer soeben erkannten Datei, ein Treffer fügt einen Hinweis hinzu, ohne die Erkennung zu verbergen. NSRL-Tutorial-Link korrigiert.

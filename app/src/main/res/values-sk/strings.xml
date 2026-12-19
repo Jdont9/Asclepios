@@ -231,7 +231,24 @@
     <string name="nsrl_removed">Zoznam NSRL odstránený</string>
     <string name="nsrl_import_empty">V tomto súbore sa nenašiel žiadny SHA-256</string>
     <string name="nsrl_imported_truncated">Importovaných odtlačkov: %d (zoznam bol orezaný na limit)</string>
-    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Hypatia#import-the-nsrl-whitelist-optional</string>
+    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Asclepios/blob/stable/README.md#import-the-nsrl-whitelist-optional</string>
+
+    <string name="nsrl_online_toggle">Online dopyt do NSRL</string>
+    <string name="nsrl_online_toggle_sub">Opýta sa HashScannera, či je zistený súbor známy v NSRL organizácie NIST</string>
+    <string name="nsrl_online_key_title">Kľúč API HashScanner</string>
+    <string name="nsrl_online_key_none">Nenastavený</string>
+    <string name="nsrl_online_key_message">Voliteľné. Na získanie kľúča si zdarma vytvorte účet na hashscanner.com. Kľúč je na tomto zariadení uložený šifrovane a používa sa len na tento dopyt.</string>
+    <string name="nsrl_online_consent">Keď sa zistí súbor, jeho odtlačok SHA-256 (nikdy nie samotný súbor) sa odošle cez https na api.hashscanner.com, ktorý vidí vašu IP adresu a kľúč. Kým sa nič nezistí, nič sa neodosiela. Zhoda znamená len to, že je súbor v NSRL katalogizovaný, nie že je bezpečný: nález zostane v zozname s poznámkou.</string>
+    <string name="nsrl_online_needs_key">Najprv zadajte kľúč API HashScanner</string>
+    <string name="nsrl_online_test">Otestovať</string>
+    <string name="nsrl_online_test_ok">Kľúč prijatý</string>
+    <string name="nsrl_online_test_401">Neplatný kľúč API</string>
+    <string name="nsrl_online_test_403">Predplatné HashScanner nie je aktívne</string>
+    <string name="nsrl_online_test_429">Dosiahol sa limit požiadaviek alebo mesačná kvóta</string>
+    <string name="nsrl_online_test_net">HashScanner sa nepodarilo kontaktovať</string>
+    <string name="nsrl_online_save_failed">Kľúč sa nepodarilo bezpečne uložiť</string>
+    <string name="threat_reason_nsrl">Známy v NSRL organizácie NIST: %s. Neznamená to, že je bezpečný: pred odstránením alebo ignorovaním to skontrolujte.</string>
+    <string name="notification_nsrl">Známy v NSRL organizácie NIST: %s</string>
     <string name="menu_scan_folder">Skontrolovať priečinok…</string>
     <string name="menu_scan_file">Skontrolovať súbor…</string>
     <string name="scan_pick_folder">Kontrola priečinka: %1$s</string>

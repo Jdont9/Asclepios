@@ -1,6 +1,6 @@
 > [!WARNING]
 > ### Este es un fork de la aplicación [original](https://github.com/Divested-Mobile/Hypatia) (abandonada) de DivestOS.
-> ### Este repositorio ([Jdont9/Hypatia](https://github.com/Jdont9/Hypatia)) es **Asclépios AV**, mi fork personal de [MaintainTeam/Hypatia](https://github.com/MaintainTeam/Hypatia), consulte [Cambios en este fork](#changes).
+> ### Este repositorio ([Jdont9/Hypatia](https://github.com/Jdont9/Hypatia)) es **Asclépios AV**, mi fork personal de [MaintainTeam/Hypatia](https://github.com/MaintainTeam/Hypatia), consulte [Cambios en este fork](#cambios-en-este-fork-490).
 
 ![Banner](./fastlane/metadata/android/en-US/images/featureGraphic.png)
 
@@ -27,11 +27,12 @@ Asistencia de IA
 Uso [Claude](https://claude.ai) (el asistente de IA de Anthropic) para escribir y actualizar el código de este fork, y para traducir sus cadenas y sus archivos README. Las traducciones hechas así pueden no haber sido revisadas por hablantes nativos: las correcciones son bienvenidas.
 
 <a id="changes"></a>
-Cambios en este fork (4.8.2)
+Cambios en este fork (4.9.0)
 ----------------------------
 Asclépios AV (id de aplicación `fr.jd.asclepios`) es [mi fork personal](https://github.com/Jdont9/Hypatia) de [MaintainTeam/Hypatia](https://github.com/MaintainTeam/Hypatia), que a su vez es un fork de la aplicación abandonada [Divested-Mobile/Hypatia](https://github.com/Divested-Mobile/Hypatia). Los APK firmados están en la [página de versiones](https://github.com/Jdont9/Hypatia/releases). En comparación con el `stable` original (3.18):
 
 - **Traducciones (todos los idiomas completos):** todas las cadenas de la app están ahora traducidas a los 27 idiomas (afrikáans, árabe, búlgaro, chino simplificado y tradicional, croata, checo, estonio, finés, francés, gallego, alemán, griego, hebreo, indonesio, italiano, japonés, polaco, portugués y portugués de Brasil, rumano, ruso, eslovaco, español, tamil, turco, ucraniano), en lugar de entre 80 y 95 de las 323 cadenas en la mayoría. La insignia de traducciones se genera ahora desde este repositorio (`graphics/translation-status.png`) en lugar del proyecto Weblate del Hypatia original, y se eliminó la insignia de IzzyOnDroid (Hypatia original). El README está disponible en francés, alemán, español, italiano, polaco y turco y se mantiene sincronizado con este.
+- **Consulta NSRL en línea (4.9.0, opcional, desactivada por defecto, sin consumo extra de batería):** Ajustes → Avanzado → *Consulta NSRL en línea* pregunta a la API de [HashScanner](https://www.hashscanner.com/api) si un archivo recién detectado figura en el NSRL del NIST (más de 1500 millones de hashes de archivos conocidos), sin nada que importar. Requiere su propia clave de API de HashScanner (basta una cuenta gratuita), guardada cifrada con el Keystore de Android; un botón *Probar* la comprueba. Solo se envía por https el SHA-256 de un archivo que las bases de firmas acaban de señalar (nunca el archivo, y nada en absoluto mientras no se detecte nada). Las respuestas se guardan en el dispositivo para análisis posteriores, un 429 (límite de peticiones o cuota mensual) pausa las consultas un tiempo, y se respeta el ajuste de Tor/Orbot. Una coincidencia **no** pone el archivo en la lista blanca, porque el NSRL solo dice «catalogado», no «seguro»: la detección permanece en la lista y en la notificación, con una línea «Conocido por el NSRL del NIST: …» para ayudarle a decidir. También se corrige el enlace del tutorial NSRL de la aplicación, que no abría el tutorial.
 - **Descargas temporales (4.8.2):** la vigilancia de APK omite los archivos de Android que empiezan por `.pending-` durante la descarga, evitando notificaciones prematuras de auditoría APK. El archivo final sigue siendo apto para la auditoría cuando se recibe un evento de archivo; el análisis antivirus en tiempo real no cambia. Los archivos terminados en `.part` o `.crdownload` tampoco se consideran APK instalables.
 - **Corrección del número de firmas (4.8.1):** el número de firmas de la pantalla de inicio se cortaba por la derecha (faltaba la última cifra). El texto ahora se reduce automáticamente para caber en su mosaico. Dependencias actualizadas (Android Gradle Plugin 9.5.3, Kotlin coroutines 1.11.0, Guava 33.8.0, BouncyCastle 1.87, commons-io 2.22.0).
 - **Auditoría del dispositivo y refuerzo (4.8.0, sin consumo extra de batería):**
@@ -104,6 +105,8 @@ La [NSRL](https://www.nist.gov/itl/ssd/software-quality-group/national-software-
 
 Sirve cualquier archivo de texto con hashes hexadecimales de 64 caracteres (listas simples, CSV, exportaciones con comillas). Para una lista propia, use en su lugar **Ajustes → Avanzado → Archivos de confianza → Importar…**.
 
+**Consulta en línea en lugar de importar (4.9.0).** Si prefiere no preparar un archivo, use en su lugar **Ajustes → Avanzado → Consulta NSRL en línea**: introduzca una clave de API de [HashScanner](https://www.hashscanner.com/register) (cuenta gratuita), toque **Probar**, lea el aviso de privacidad y active la opción. Cuando se detecta un archivo, su SHA-256 (nunca el archivo) se envía por https a `api.hashscanner.com`, que ve su dirección IP y su clave; en caso contrario no se envía nada. Cada plan tiene sus propios límites (vea [sus precios](https://www.hashscanner.com/pricing)); como solo se consultan las detecciones y las respuestas se guardan, el número de peticiones es bajo. A diferencia de la importación manual, una coincidencia no oculta la detección: solo le añade una nota.
+
 Características
 ---------------
 - Impacto casi nulo en la batería: nunca notará ningún impacto en la batería
@@ -111,7 +114,7 @@ Características
 - Eficiente en memoria: con las bases de datos por defecto activadas usa menos de 120 MB.
 - Análisis normal: permite elegir /system, almacenamiento interno, almacenamiento externo y apps instaladas
 - Escáner en tiempo real: puede detectar malware en tiempo real al escribir/renombrar en el almacenamiento interno, y analiza las apps cuando se instalan o actualizan
-- Totalmente sin conexión: Internet solo se usa para descargar las bases de firmas, los archivos nunca salen de su dispositivo
+- Totalmente sin conexión por defecto: Internet solo se usa para descargar las bases de firmas, los archivos nunca salen de su dispositivo (la consulta NSRL en línea, opcional y desactivada por defecto, envía solo el SHA-256 de un archivo recién detectado, nunca el archivo)
 - Actualizaciones automáticas de bases de datos opcionales: frecuencia configurable (de 6 h a una vez por semana) y red (solo Wi-Fi por defecto, datos móviles opcionales), descarga solo si el servidor tiene un archivo más reciente (HTTP 304)
 - Persistencia: se reinicia automáticamente al arrancar/actualizar
 - Código minúsculo: con menos de 1000 sloc, hasta alguien con conocimientos básicos de programación puede auditarlo
@@ -174,7 +177,7 @@ Permisos
 --------
 - `ACCESS_NETWORK_STATE`: comprueba si hay una red disponible antes de actualizar las bases de datos.
 - `FOREGROUND_SERVICE` y `FOREGROUND_SERVICE_SPECIAL_USE`: usados para el análisis en tiempo real.
-- `INTERNET`: descargar y actualizar las bases de datos.
+- `INTERNET`: descargar y actualizar las bases de datos, y la consulta NSRL en línea opcional.
 - `MANAGE_EXTERNAL_STORAGE`: usado para leer archivos maliciosos al analizar y para eliminar archivos infectados.
 - `WRITE_EXTERNAL_STORAGE` y `READ_EXTERNAL_STORAGE`: usados para analizar y eliminar archivos infectados en versiones antiguas de Android.
 - `QUERY_ALL_PACKAGES`: usado para analizar apps maliciosas.
@@ -210,6 +213,7 @@ Créditos
 - Amnistía Internacional por bases de datos adicionales (CC BY 2.0)
 - Echap por bases de datos adicionales (CC BY 4.0)
 - MalwareBazaar por bases de datos adicionales (CC0)
+- HashScanner por la API de la consulta NSRL en línea opcional
 - RecursiveFileObserver.java (GPL-3.0-or-later): Daniel Gultsch, ownCloud Inc., Bartek Przybylski
 - GPGDetachedSignatureVerifier.java (GPL-2.0-or-later): Federico Fissore, Arduino LLC
 - Petra Mirelli por el banner de la app/gráfico de funciones y varios retoques.

@@ -223,7 +223,24 @@
     <string name="nsrl_removed">NSRL-lys verwyder</string>
     <string name="nsrl_import_empty">Geen SHA-256 in hierdie lêer gevind nie</string>
     <string name="nsrl_imported_truncated">%d vingerafdrukke ingevoer (die lys is by die perk afgesny)</string>
-    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Hypatia#import-the-nsrl-whitelist-optional</string>
+    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Asclepios/blob/stable/README.md#import-the-nsrl-whitelist-optional</string>
+
+    <string name="nsrl_online_toggle">NSRL-opsoek aanlyn</string>
+    <string name="nsrl_online_toggle_sub">Vra HashScanner of \'n bespeurde lêer in die NIST NSRL bekend is</string>
+    <string name="nsrl_online_key_title">HashScanner-API-sleutel</string>
+    <string name="nsrl_online_key_none">Nie gestel nie</string>
+    <string name="nsrl_online_key_message">Opsioneel. Skep \'n gratis rekening by hashscanner.com om \'n sleutel te kry. Dit word geënkripteer op hierdie toestel gestoor en slegs vir hierdie opsoek gebruik.</string>
+    <string name="nsrl_online_consent">Wanneer \'n lêer bespeur word, word sy SHA-256-vingerafdruk (nooit die lêer self nie) oor https na api.hashscanner.com gestuur, wat jou IP-adres en sleutel sien. Niks word gestuur solank niks bespeur word nie. \'n Passing beteken net die lêer is in die NSRL gekatalogiseer, nie dat dit veilig is nie: die bespeuring bly in die lys, met \'n nota.</string>
+    <string name="nsrl_online_needs_key">Voer eers jou HashScanner-API-sleutel in</string>
+    <string name="nsrl_online_test">Toets</string>
+    <string name="nsrl_online_test_ok">Sleutel aanvaar</string>
+    <string name="nsrl_online_test_401">Ongeldige API-sleutel</string>
+    <string name="nsrl_online_test_403">HashScanner-intekening onaktief</string>
+    <string name="nsrl_online_test_429">Tempobeperking of maandelikse kwota bereik</string>
+    <string name="nsrl_online_test_net">Kon nie HashScanner bereik nie</string>
+    <string name="nsrl_online_save_failed">Kon nie die sleutel veilig stoor nie</string>
+    <string name="threat_reason_nsrl">Bekend in die NIST NSRL: %s. Dit maak dit nie veilig nie: kontroleer voor jy dit uitvee of ignoreer.</string>
+    <string name="notification_nsrl">Bekend in die NIST NSRL: %s</string>
     <string name="menu_scan_folder">Skandeer \'n lêergids…</string>
     <string name="menu_scan_file">Skandeer \'n lêer…</string>
     <string name="scan_pick_folder">Skandeer lêergids: %1$s</string>

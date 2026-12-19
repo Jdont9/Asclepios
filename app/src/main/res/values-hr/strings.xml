@@ -231,7 +231,24 @@
     <string name="nsrl_removed">NSRL popis uklonjen</string>
     <string name="nsrl_import_empty">U ovoj datoteci nije pronađen nijedan SHA-256</string>
     <string name="nsrl_imported_truncated">Uvezeno otisaka: %d (popis je skraćen na ograničenje)</string>
-    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Hypatia#import-the-nsrl-whitelist-optional</string>
+    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Asclepios/blob/stable/README.md#import-the-nsrl-whitelist-optional</string>
+
+    <string name="nsrl_online_toggle">NSRL upit na mreži</string>
+    <string name="nsrl_online_toggle_sub">Pita HashScanner je li otkrivena datoteka poznata u NSRL-u NIST-a</string>
+    <string name="nsrl_online_key_title">API ključ za HashScanner</string>
+    <string name="nsrl_online_key_none">Nije postavljen</string>
+    <string name="nsrl_online_key_message">Neobavezno. Za dobivanje ključa otvorite besplatan račun na hashscanner.com. Pohranjuje se šifriran na ovom uređaju i koristi samo za ovaj upit.</string>
+    <string name="nsrl_online_consent">Kad se datoteka otkrije, njezin SHA-256 otisak (nikad sama datoteka) šalje se preko https-a na api.hashscanner.com, koji vidi vašu IP adresu i ključ. Dok se ništa ne otkrije, ništa se ne šalje. Podudaranje znači samo da je datoteka kataloginirana u NSRL-u, a ne da je sigurna: otkriće ostaje na popisu s napomenom.</string>
+    <string name="nsrl_online_needs_key">Prvo unesite svoj API ključ za HashScanner</string>
+    <string name="nsrl_online_test">Testiraj</string>
+    <string name="nsrl_online_test_ok">Ključ prihvaćen</string>
+    <string name="nsrl_online_test_401">Neispravan API ključ</string>
+    <string name="nsrl_online_test_403">Pretplata na HashScanner nije aktivna</string>
+    <string name="nsrl_online_test_429">Dosegnuto je ograničenje zahtjeva ili mjesečna kvota</string>
+    <string name="nsrl_online_test_net">HashScanner nije dostupan</string>
+    <string name="nsrl_online_save_failed">Ključ nije moguće sigurno pohraniti</string>
+    <string name="threat_reason_nsrl">Poznato u NSRL-u NIST-a: %s. To ne znači da je sigurno: provjerite prije brisanja ili zanemarivanja.</string>
+    <string name="notification_nsrl">Poznato u NSRL-u NIST-a: %s</string>
     <string name="menu_scan_folder">Skeniraj mapu…</string>
     <string name="menu_scan_file">Skeniraj datoteku…</string>
     <string name="scan_pick_folder">Skeniranje mape: %1$s</string>

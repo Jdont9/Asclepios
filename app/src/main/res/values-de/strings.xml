@@ -223,7 +223,24 @@
     <string name="nsrl_removed">NSRL-Liste entfernt</string>
     <string name="nsrl_import_empty">Keine SHA-256 in dieser Datei gefunden</string>
     <string name="nsrl_imported_truncated">%d Fingerabdrücke importiert (die Liste wurde am Limit abgeschnitten)</string>
-    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Hypatia/blob/main/README.de.md#nsrl</string>
+    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Asclepios/blob/stable/README.de.md#nsrl-whitelist-importieren-optional</string>
+
+    <string name="nsrl_online_toggle">NSRL-Online-Abfrage</string>
+    <string name="nsrl_online_toggle_sub">Fragt HashScanner, ob eine erkannte Datei im NSRL des NIST bekannt ist</string>
+    <string name="nsrl_online_key_title">HashScanner-API-Schlüssel</string>
+    <string name="nsrl_online_key_none">Nicht festgelegt</string>
+    <string name="nsrl_online_key_message">Optional. Erstellen Sie auf hashscanner.com ein kostenloses Konto, um einen Schlüssel zu erhalten. Er wird verschlüsselt auf diesem Gerät gespeichert und nur für diese Abfrage verwendet.</string>
+    <string name="nsrl_online_consent">Wird eine Datei erkannt, wird ihr SHA-256-Fingerabdruck (nie die Datei selbst) per https an api.hashscanner.com gesendet; dort sind Ihre IP-Adresse und Ihr Schlüssel sichtbar. Solange nichts erkannt wird, wird nichts gesendet. Ein Treffer bedeutet nur, dass die Datei im NSRL verzeichnet ist, nicht dass sie sicher ist: Die Erkennung bleibt mit einem Hinweis in der Liste.</string>
+    <string name="nsrl_online_needs_key">Geben Sie zuerst Ihren HashScanner-API-Schlüssel ein</string>
+    <string name="nsrl_online_test">Testen</string>
+    <string name="nsrl_online_test_ok">Schlüssel akzeptiert</string>
+    <string name="nsrl_online_test_401">Ungültiger API-Schlüssel</string>
+    <string name="nsrl_online_test_403">HashScanner-Abonnement inaktiv</string>
+    <string name="nsrl_online_test_429">Ratenlimit oder Monatskontingent erreicht</string>
+    <string name="nsrl_online_test_net">HashScanner nicht erreichbar</string>
+    <string name="nsrl_online_save_failed">Schlüssel konnte nicht sicher gespeichert werden</string>
+    <string name="threat_reason_nsrl">Im NSRL des NIST bekannt: %s. Das macht die Datei nicht sicher: Prüfen Sie sie, bevor Sie sie löschen oder ignorieren.</string>
+    <string name="notification_nsrl">Im NSRL des NIST bekannt: %s</string>
     <string name="menu_scan_folder">Ordner scannen…</string>
     <string name="menu_scan_file">Datei scannen…</string>
     <string name="scan_pick_folder">Ordner wird gescannt: %1$s</string>

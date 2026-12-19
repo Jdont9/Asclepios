@@ -223,7 +223,24 @@
     <string name="nsrl_removed">Daftar NSRL dihapus</string>
     <string name="nsrl_import_empty">Tidak ada SHA-256 ditemukan di berkas ini</string>
     <string name="nsrl_imported_truncated">%d sidik jari diimpor (daftar dipotong pada batas)</string>
-    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Hypatia#import-the-nsrl-whitelist-optional</string>
+    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Asclepios/blob/stable/README.md#import-the-nsrl-whitelist-optional</string>
+
+    <string name="nsrl_online_toggle">Pencarian NSRL online</string>
+    <string name="nsrl_online_toggle_sub">Menanyakan ke HashScanner apakah berkas yang terdeteksi dikenal di NSRL NIST</string>
+    <string name="nsrl_online_key_title">Kunci API HashScanner</string>
+    <string name="nsrl_online_key_none">Belum diatur</string>
+    <string name="nsrl_online_key_message">Opsional. Buat akun gratis di hashscanner.com untuk mendapatkan kunci. Kunci disimpan terenkripsi di perangkat ini dan hanya dipakai untuk pencarian ini.</string>
+    <string name="nsrl_online_consent">Saat berkas terdeteksi, sidik jari SHA-256-nya (bukan berkasnya) dikirim lewat https ke api.hashscanner.com, yang melihat alamat IP dan kunci Anda. Tidak ada yang dikirim selama tidak ada yang terdeteksi. Kecocokan hanya berarti berkas tercatat di NSRL, bukan berarti aman: deteksi tetap ada di daftar, dengan catatan.</string>
+    <string name="nsrl_online_needs_key">Masukkan dulu kunci API HashScanner Anda</string>
+    <string name="nsrl_online_test">Uji</string>
+    <string name="nsrl_online_test_ok">Kunci diterima</string>
+    <string name="nsrl_online_test_401">Kunci API tidak valid</string>
+    <string name="nsrl_online_test_403">Langganan HashScanner tidak aktif</string>
+    <string name="nsrl_online_test_429">Batas permintaan atau kuota bulanan tercapai</string>
+    <string name="nsrl_online_test_net">Tidak dapat menghubungi HashScanner</string>
+    <string name="nsrl_online_save_failed">Tidak dapat menyimpan kunci dengan aman</string>
+    <string name="threat_reason_nsrl">Dikenal di NSRL NIST: %s. Itu tidak berarti aman: periksa sebelum menghapus atau mengabaikan.</string>
+    <string name="notification_nsrl">Dikenal di NSRL NIST: %s</string>
     <string name="menu_scan_folder">Pindai folder…</string>
     <string name="menu_scan_file">Pindai berkas…</string>
     <string name="scan_pick_folder">Memindai folder: %1$s</string>

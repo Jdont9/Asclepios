@@ -231,7 +231,24 @@
     <string name="nsrl_removed">NSRL-i loend eemaldatud</string>
     <string name="nsrl_import_empty">Selles failis ei leitud ühtegi SHA-256 väärtust</string>
     <string name="nsrl_imported_truncated">Imporditud sõrmejälgi: %d (loend lõigati piirini)</string>
-    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Hypatia#import-the-nsrl-whitelist-optional</string>
+    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Asclepios/blob/stable/README.md#import-the-nsrl-whitelist-optional</string>
+
+    <string name="nsrl_online_toggle">NSRL-i veebipäring</string>
+    <string name="nsrl_online_toggle_sub">Küsib HashScannerilt, kas tuvastatud fail on NIST-i NSRL-is teada</string>
+    <string name="nsrl_online_key_title">HashScanneri API võti</string>
+    <string name="nsrl_online_key_none">Määramata</string>
+    <string name="nsrl_online_key_message">Valikuline. Võtme saamiseks looge hashscanner.com-is tasuta konto. See salvestatakse selles seadmes krüptituna ja seda kasutatakse ainult selle päringu jaoks.</string>
+    <string name="nsrl_online_consent">Kui fail tuvastatakse, saadetakse selle SHA-256 sõrmejälg (mitte kunagi fail ise) https-i kaudu aadressile api.hashscanner.com, mis näeb teie IP-aadressi ja võtit. Kuni midagi ei tuvastata, ei saadeta midagi. Vaste tähendab ainult, et fail on NSRL-is kataloogitud, mitte et see on turvaline: tuvastus jääb loendisse märkusega.</string>
+    <string name="nsrl_online_needs_key">Sisestage kõigepealt oma HashScanneri API võti</string>
+    <string name="nsrl_online_test">Testi</string>
+    <string name="nsrl_online_test_ok">Võti aktsepteeritud</string>
+    <string name="nsrl_online_test_401">Kehtetu API võti</string>
+    <string name="nsrl_online_test_403">HashScanneri tellimus pole aktiivne</string>
+    <string name="nsrl_online_test_429">Päringute piir või kuukvoot on täis</string>
+    <string name="nsrl_online_test_net">HashScannerini ei õnnestunud jõuda</string>
+    <string name="nsrl_online_save_failed">Võtit ei õnnestunud turvaliselt salvestada</string>
+    <string name="threat_reason_nsrl">Teada NIST-i NSRL-is: %s. See ei tähenda, et fail on turvaline: kontrollige enne kustutamist või eiramist.</string>
+    <string name="notification_nsrl">Teada NIST-i NSRL-is: %s</string>
     <string name="menu_scan_folder">Skanni kausta…</string>
     <string name="menu_scan_file">Skanni faili…</string>
     <string name="scan_pick_folder">Kausta skannimine: %1$s</string>

@@ -223,7 +223,24 @@
     <string name="nsrl_removed">تمت إزالة قائمة NSRL</string>
     <string name="nsrl_import_empty">لم يتم العثور على SHA-256 في هذا الملف</string>
     <string name="nsrl_imported_truncated">تم استيراد %d بصمة (تم اقتطاع القائمة عند الحد الأقصى)</string>
-    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Hypatia#import-the-nsrl-whitelist-optional</string>
+    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Asclepios/blob/stable/README.md#import-the-nsrl-whitelist-optional</string>
+
+    <string name="nsrl_online_toggle">بحث NSRL عبر الإنترنت</string>
+    <string name="nsrl_online_toggle_sub">يسأل HashScanner إن كان الملف المكتشف معروفًا في NSRL التابع لـ NIST</string>
+    <string name="nsrl_online_key_title">مفتاح واجهة HashScanner البرمجية (API)</string>
+    <string name="nsrl_online_key_none">غير محدد</string>
+    <string name="nsrl_online_key_message">اختياري. أنشئ حسابًا مجانيًا على hashscanner.com للحصول على مفتاح. يُخزَّن مشفّرًا على هذا الجهاز ولا يُستخدم إلا لهذا البحث.</string>
+    <string name="nsrl_online_consent">عند اكتشاف ملف، تُرسَل بصمته SHA-256 (وليس الملف نفسه) عبر https إلى api.hashscanner.com، الذي يرى عنوان IP الخاص بك ومفتاحك. لا يُرسَل شيء ما دام لم يُكتشف شيء. التطابق يعني فقط أن الملف مفهرس في NSRL وليس أنه آمن: يبقى الاكتشاف في القائمة مع ملاحظة.</string>
+    <string name="nsrl_online_needs_key">أدخل مفتاح HashScanner API أولًا</string>
+    <string name="nsrl_online_test">اختبار</string>
+    <string name="nsrl_online_test_ok">تم قبول المفتاح</string>
+    <string name="nsrl_online_test_401">مفتاح API غير صالح</string>
+    <string name="nsrl_online_test_403">اشتراك HashScanner غير نشط</string>
+    <string name="nsrl_online_test_429">تم بلوغ حد الطلبات أو الحصة الشهرية</string>
+    <string name="nsrl_online_test_net">تعذّر الوصول إلى HashScanner</string>
+    <string name="nsrl_online_save_failed">تعذّر تخزين المفتاح بأمان</string>
+    <string name="threat_reason_nsrl">معروف في NSRL التابع لـ NIST: %s. هذا لا يجعله آمنًا: تحقق قبل الحذف أو التجاهل.</string>
+    <string name="notification_nsrl">معروف في NSRL التابع لـ NIST: %s</string>
     <string name="menu_scan_folder">فحص مجلد…</string>
     <string name="menu_scan_file">فحص ملف…</string>
     <string name="scan_pick_folder">جارٍ فحص المجلد: %1$s</string>

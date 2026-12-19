@@ -228,7 +228,24 @@
     <string name="nsrl_removed">Lista NSRL removida</string>
     <string name="nsrl_import_empty">Nenhum SHA-256 encontrado neste arquivo</string>
     <string name="nsrl_imported_truncated">%d impressões digitais importadas (a lista foi cortada no limite)</string>
-    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Hypatia#import-the-nsrl-whitelist-optional</string>
+    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Asclepios/blob/stable/README.md#import-the-nsrl-whitelist-optional</string>
+
+    <string name="nsrl_online_toggle">Consulta NSRL online</string>
+    <string name="nsrl_online_toggle_sub">Pergunta ao HashScanner se um arquivo detectado é conhecido pelo NSRL do NIST</string>
+    <string name="nsrl_online_key_title">Chave de API do HashScanner</string>
+    <string name="nsrl_online_key_none">Não definida</string>
+    <string name="nsrl_online_key_message">Opcional. Crie uma conta gratuita em hashscanner.com para obter uma chave. Ela é armazenada criptografada neste dispositivo e usada apenas para esta consulta.</string>
+    <string name="nsrl_online_consent">Quando um arquivo é detectado, a impressão digital SHA-256 dele (nunca o arquivo) é enviada por https para api.hashscanner.com, que vê seu endereço IP e sua chave. Nada é enviado enquanto nada for detectado. Uma correspondência significa apenas que o arquivo consta no NSRL, não que seja seguro: a detecção permanece na lista, com uma observação.</string>
+    <string name="nsrl_online_needs_key">Digite primeiro sua chave de API do HashScanner</string>
+    <string name="nsrl_online_test">Testar</string>
+    <string name="nsrl_online_test_ok">Chave aceita</string>
+    <string name="nsrl_online_test_401">Chave de API inválida</string>
+    <string name="nsrl_online_test_403">Assinatura do HashScanner inativa</string>
+    <string name="nsrl_online_test_429">Limite de requisições ou cota mensal atingidos</string>
+    <string name="nsrl_online_test_net">Não foi possível acessar o HashScanner</string>
+    <string name="nsrl_online_save_failed">Não foi possível armazenar a chave com segurança</string>
+    <string name="threat_reason_nsrl">Conhecido pelo NSRL do NIST: %s. Isso não o torna seguro: verifique antes de excluir ou ignorar.</string>
+    <string name="notification_nsrl">Conhecido pelo NSRL do NIST: %s</string>
     <string name="menu_scan_folder">Verificar uma pasta…</string>
     <string name="menu_scan_file">Verificar um arquivo…</string>
     <string name="scan_pick_folder">Verificando pasta: %1$s</string>

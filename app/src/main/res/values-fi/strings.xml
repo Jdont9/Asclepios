@@ -231,7 +231,24 @@
     <string name="nsrl_removed">NSRL-luettelo poistettu</string>
     <string name="nsrl_import_empty">Tästä tiedostosta ei löytynyt SHA-256-tiivistettä</string>
     <string name="nsrl_imported_truncated">Tuotu sormenjälkiä: %d (luettelo katkaistiin rajaan)</string>
-    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Hypatia#import-the-nsrl-whitelist-optional</string>
+    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Asclepios/blob/stable/README.md#import-the-nsrl-whitelist-optional</string>
+
+    <string name="nsrl_online_toggle">NSRL-haku verkossa</string>
+    <string name="nsrl_online_toggle_sub">Kysyy HashScannerilta, onko havaittu tiedosto tunnettu NIST:n NSRL:ssä</string>
+    <string name="nsrl_online_key_title">HashScannerin API-avain</string>
+    <string name="nsrl_online_key_none">Ei asetettu</string>
+    <string name="nsrl_online_key_message">Valinnainen. Luo ilmainen tili osoitteessa hashscanner.com saadaksesi avaimen. Se tallennetaan salattuna tälle laitteelle ja sitä käytetään vain tähän hakuun.</string>
+    <string name="nsrl_online_consent">Kun tiedosto havaitaan, sen SHA-256-sormenjälki (ei koskaan itse tiedostoa) lähetetään https-yhteydellä osoitteeseen api.hashscanner.com, joka näkee IP-osoitteesi ja avaimesi. Mitään ei lähetetä, kun mitään ei ole havaittu. Osuma tarkoittaa vain, että tiedosto on luetteloitu NSRL:ssä, ei että se on turvallinen: havainto pysyy luettelossa huomautuksen kanssa.</string>
+    <string name="nsrl_online_needs_key">Syötä ensin HashScannerin API-avain</string>
+    <string name="nsrl_online_test">Testaa</string>
+    <string name="nsrl_online_test_ok">Avain hyväksytty</string>
+    <string name="nsrl_online_test_401">Virheellinen API-avain</string>
+    <string name="nsrl_online_test_403">HashScannerin tilaus ei ole aktiivinen</string>
+    <string name="nsrl_online_test_429">Pyyntöraja tai kuukausikiintiö on täynnä</string>
+    <string name="nsrl_online_test_net">HashScanneriin ei saatu yhteyttä</string>
+    <string name="nsrl_online_save_failed">Avainta ei voitu tallentaa turvallisesti</string>
+    <string name="threat_reason_nsrl">Tunnettu NIST:n NSRL:ssä: %s. Se ei tarkoita, että se on turvallinen: tarkista ennen poistamista tai ohittamista.</string>
+    <string name="notification_nsrl">Tunnettu NIST:n NSRL:ssä: %s</string>
     <string name="menu_scan_folder">Skannaa kansio…</string>
     <string name="menu_scan_file">Skannaa tiedosto…</string>
     <string name="scan_pick_folder">Skannataan kansiota: %1$s</string>

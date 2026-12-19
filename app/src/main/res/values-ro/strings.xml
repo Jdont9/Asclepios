@@ -224,7 +224,24 @@
     <string name="nsrl_removed">Lista NSRL a fost eliminată</string>
     <string name="nsrl_import_empty">Niciun SHA-256 găsit în acest fișier</string>
     <string name="nsrl_imported_truncated">%d amprente importate (lista a fost tăiată la limită)</string>
-    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Hypatia#import-the-nsrl-whitelist-optional</string>
+    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Asclepios/blob/stable/README.md#import-the-nsrl-whitelist-optional</string>
+
+    <string name="nsrl_online_toggle">Interogare NSRL online</string>
+    <string name="nsrl_online_toggle_sub">Întreabă HashScanner dacă un fișier detectat este cunoscut în NSRL-ul NIST</string>
+    <string name="nsrl_online_key_title">Cheie API HashScanner</string>
+    <string name="nsrl_online_key_none">Nesetată</string>
+    <string name="nsrl_online_key_message">Opțional. Creați un cont gratuit pe hashscanner.com pentru a obține o cheie. Este stocată criptat pe acest dispozitiv și folosită doar pentru această interogare.</string>
+    <string name="nsrl_online_consent">Când este detectat un fișier, amprenta sa SHA-256 (niciodată fișierul) este trimisă prin https la api.hashscanner.com, care vă vede adresa IP și cheia. Nu se trimite nimic cât timp nu este detectat nimic. O potrivire înseamnă doar că fișierul este catalogat în NSRL, nu că este sigur: detecția rămâne în listă, cu o notă.</string>
+    <string name="nsrl_online_needs_key">Introduceți mai întâi cheia API HashScanner</string>
+    <string name="nsrl_online_test">Testează</string>
+    <string name="nsrl_online_test_ok">Cheie acceptată</string>
+    <string name="nsrl_online_test_401">Cheie API nevalidă</string>
+    <string name="nsrl_online_test_403">Abonamentul HashScanner este inactiv</string>
+    <string name="nsrl_online_test_429">Limita de cereri sau cota lunară a fost atinsă</string>
+    <string name="nsrl_online_test_net">Nu s-a putut contacta HashScanner</string>
+    <string name="nsrl_online_save_failed">Cheia nu a putut fi stocată în siguranță</string>
+    <string name="threat_reason_nsrl">Cunoscut în NSRL-ul NIST: %s. Asta nu îl face sigur: verificați înainte de a-l șterge sau ignora.</string>
+    <string name="notification_nsrl">Cunoscut în NSRL-ul NIST: %s</string>
     <string name="menu_scan_folder">Scanează un dosar…</string>
     <string name="menu_scan_file">Scanează un fișier…</string>
     <string name="scan_pick_folder">Se scanează dosarul: %1$s</string>

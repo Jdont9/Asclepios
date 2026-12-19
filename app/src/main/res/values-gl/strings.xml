@@ -231,7 +231,24 @@
     <string name="nsrl_removed">Lista NSRL eliminada</string>
     <string name="nsrl_import_empty">Non se atopou ningún SHA-256 neste ficheiro</string>
     <string name="nsrl_imported_truncated">%d pegadas importadas (a lista cortouse no límite)</string>
-    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Hypatia#import-the-nsrl-whitelist-optional</string>
+    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Asclepios/blob/stable/README.md#import-the-nsrl-whitelist-optional</string>
+
+    <string name="nsrl_online_toggle">Consulta NSRL en liña</string>
+    <string name="nsrl_online_toggle_sub">Pregunta a HashScanner se un ficheiro detectado é coñecido polo NSRL do NIST</string>
+    <string name="nsrl_online_key_title">Clave de API de HashScanner</string>
+    <string name="nsrl_online_key_none">Sen definir</string>
+    <string name="nsrl_online_key_message">Opcional. Cree unha conta gratuíta en hashscanner.com para obter unha clave. Gárdase cifrada neste dispositivo e só se usa para esta consulta.</string>
+    <string name="nsrl_online_consent">Cando se detecta un ficheiro, a súa pegada SHA-256 (nunca o ficheiro) envíase por https a api.hashscanner.com, que ve o seu enderezo IP e a súa clave. Non se envía nada mentres non se detecte nada. Unha coincidencia só significa que o ficheiro figura no NSRL, non que sexa seguro: a detección permanece na lista, cunha nota.</string>
+    <string name="nsrl_online_needs_key">Introduza primeiro a súa clave de API de HashScanner</string>
+    <string name="nsrl_online_test">Probar</string>
+    <string name="nsrl_online_test_ok">Clave aceptada</string>
+    <string name="nsrl_online_test_401">Clave de API non válida</string>
+    <string name="nsrl_online_test_403">Subscrición de HashScanner inactiva</string>
+    <string name="nsrl_online_test_429">Alcanzouse o límite de peticións ou a cota mensual</string>
+    <string name="nsrl_online_test_net">Non se puido contactar con HashScanner</string>
+    <string name="nsrl_online_save_failed">Non se puido gardar a clave de forma segura</string>
+    <string name="threat_reason_nsrl">Coñecido polo NSRL do NIST: %s. Iso non o fai seguro: comprobe antes de eliminalo ou ignoralo.</string>
+    <string name="notification_nsrl">Coñecido polo NSRL do NIST: %s</string>
     <string name="menu_scan_folder">Analizar un cartafol…</string>
     <string name="menu_scan_file">Analizar un ficheiro…</string>
     <string name="scan_pick_folder">Analizando cartafol: %1$s</string>

@@ -1,6 +1,6 @@
 > [!WARNING]
 > ### Bu, DivestOS'un [özgün](https://github.com/Divested-Mobile/Hypatia) (terk edilmiş) uygulamasının bir çatalıdır (fork).
-> ### Bu depo ([Jdont9/Hypatia](https://github.com/Jdont9/Hypatia)), [MaintainTeam/Hypatia](https://github.com/MaintainTeam/Hypatia) projesinin kişisel çatalım olan **Asclépios AV**'dir, bkz. [Bu çataldaki değişiklikler](#changes).
+> ### Bu depo ([Jdont9/Hypatia](https://github.com/Jdont9/Hypatia)), [MaintainTeam/Hypatia](https://github.com/MaintainTeam/Hypatia) projesinin kişisel çatalım olan **Asclépios AV**'dir, bkz. [Bu çataldaki değişiklikler](#bu-%C3%A7ataldaki-de%C4%9Fi%C5%9Fiklikler-490).
 
 ![Afiş](./fastlane/metadata/android/en-US/images/featureGraphic.png)
 
@@ -27,11 +27,12 @@ Yapay zekâ desteği
 Bu çatalın kodunu yazmak ve güncellemek, ayrıca dizelerini ve README dosyalarını çevirmek için [Claude](https://claude.ai) (Anthropic'in yapay zekâ asistanı) kullanıyorum. Bu şekilde yapılan çeviriler ana dili konuşanlarca gözden geçirilmemiş olabilir: düzeltmeler memnuniyetle karşılanır.
 
 <a id="changes"></a>
-Bu çataldaki değişiklikler (4.8.2)
+Bu çataldaki değişiklikler (4.9.0)
 ----------------------------------
 Asclépios AV (uygulama kimliği `fr.jd.asclepios`), kendisi de terk edilmiş [Divested-Mobile/Hypatia](https://github.com/Divested-Mobile/Hypatia) uygulamasının çatalı olan [MaintainTeam/Hypatia](https://github.com/MaintainTeam/Hypatia) projesinin [kişisel çatalım](https://github.com/Jdont9/Hypatia)'dır. İmzalı APK'lar [sürümler sayfasındadır](https://github.com/Jdont9/Hypatia/releases). Özgün `stable` (3.18) ile karşılaştırıldığında:
 
 - **Çeviriler (tüm diller tamam):** uygulamanın tüm dizeleri artık 27 dilin tamamında çevrilmiştir (Afrikaanca, Arapça, Bulgarca, Basitleştirilmiş ve Geleneksel Çince, Hırvatça, Çekçe, Estonca, Fince, Fransızca, Galiçyaca, Almanca, Yunanca, İbranice, Endonezce, İtalyanca, Japonca, Lehçe, Portekizce ve Brezilya Portekizcesi, Romence, Rusça, Slovakça, İspanyolca, Tamilce, Türkçe, Ukraynaca); çoğunda 323 dizenin yalnızca 80 ile 95'i çevrilmişti. Çeviri rozeti artık özgün Hypatia'nın Weblate projesi yerine bu depodan üretilir (`graphics/translation-status.png`) ve IzzyOnDroid rozeti (özgün Hypatia) kaldırıldı. README Fransızca, Almanca, İspanyolca, İtalyanca, Lehçe ve Türkçe olarak mevcuttur ve bununla eşzamanlı tutulur.
+- **Çevrimiçi NSRL sorgusu (4.9.0, isteğe bağlı, varsayılan olarak kapalı, ek pil tüketimi yok):** Ayarlar → Gelişmiş → *Çevrimiçi NSRL sorgusu*, az önce algılanan bir dosyanın NIST NSRL'de kayıtlı olup olmadığını (1,5 milyardan fazla bilinen dosya özeti) [HashScanner](https://www.hashscanner.com/api) API'sine sorar; içe aktarılacak bir şey yoktur. Kendi HashScanner API anahtarınız gerekir (ücretsiz hesap yeterlidir); anahtar Android Keystore ile şifrelenerek saklanır ve bir *Sına* düğmesi onu denetler. Https üzerinden yalnızca imza veri tabanlarının az önce işaretlediği dosyanın SHA-256 değeri gönderilir (dosyanın kendisi asla, hiçbir şey algılanmıyorsa da hiçbir şey gönderilmez). Yanıtlar sonraki taramalar için cihazda saklanır, 429 (istek sınırı veya aylık kota) sorguları bir süre durdurur ve Tor/Orbot ayarına uyulur. Bir eşleşme dosyayı beyaz listeye **almaz**, çünkü NSRL yalnızca “kayıtlı” der, “güvenli” demez: algılama listede ve bildirimde kalır; karar vermenize yardımcı olmak için “NIST NSRL'de biliniyor: …” satırı eklenir. Ayrıca uygulamadaki NSRL öğreticisi bağlantısı da düzeltildi; öğreticiyi açmıyordu.
 - **Geçici indirme dosyaları (4.8.2):** APK izleyici, indirme sırasında `.pending-` ile başlayan Android dosyalarını atlayarak erken APK denetimi bildirimlerini önler. Son dosya, bir dosya olayı alındığında hâlâ denetlenebilir; gerçek zamanlı kötü amaçlı yazılım taraması değişmez. `.part` veya `.crdownload` ile biten dosyalar da yüklenebilir APK olarak değerlendirilmez.
 - **İmza sayısı düzeltmesi (4.8.1):** ana ekrandaki imza sayısı sağdan kesiliyordu (son rakam eksikti). Metin artık kutucuğuna sığması için otomatik küçülür. Bağımlılıklar güncellendi (Android Gradle Plugin 9.5.3, Kotlin coroutines 1.11.0, Guava 33.8.0, BouncyCastle 1.87, commons-io 2.22.0).
 - **Aygıt denetimi ve sağlamlaştırma (4.8.0, ek pil kullanımı yok):**
@@ -104,6 +105,8 @@ NSRL'de «bilinen», kataloglanmış demektir, garantili güvenli demek değildi
 
 64 karakterlik onaltılık özetler içeren her metin dosyası çalışır (düz listeler, CSV, tırnaklı dışa aktarmalar). Kendi listeniz için bunun yerine **Ayarlar → Gelişmiş → Güvenilen dosyalar → İçe aktar…** yolunu kullanın.
 
+**İçe aktarma yerine çevrimiçi sorgu (4.9.0).** Dosya hazırlamak istemiyorsanız bunun yerine **Ayarlar → Gelişmiş → Çevrimiçi NSRL sorgusu** seçeneğini kullanın: bir [HashScanner](https://www.hashscanner.com/register) API anahtarı girin (ücretsiz hesap), **Sına**'ya dokunun, gizlilik bildirimini okuyup seçeneği açın. Bir dosya algılandığında SHA-256 değeri (dosyanın kendisi asla) https ile IP adresinizi ve anahtarınızı gören `api.hashscanner.com`'a gönderilir; aksi halde hiçbir şey gönderilmez. Her planın kendi sınırları vardır ([fiyatlandırmalarına](https://www.hashscanner.com/pricing) bakın); yalnızca algılamalar sorgulandığı ve yanıtlar saklandığı için istek sayısı düşük kalır. Elle içe aktarmanın aksine bir eşleşme algılamayı gizlemez, yalnızca ona bir not ekler.
+
 Özellikler
 ----------
 - Neredeyse sıfır pil etkisi: pil üzerinde hiçbir etki fark etmezsiniz
@@ -111,7 +114,7 @@ NSRL'de «bilinen», kataloglanmış demektir, garantili güvenli demek değildi
 - Bellek verimli: varsayılan veri tabanları açıkken 120 MB'tan azını kullanır.
 - Normal tarama: /system, dahili depolama, harici depolama ve kurulu uygulamaların seçilmesine izin verir
 - Gerçek zamanlı tarayıcı: dahili depolamada yazma/yeniden adlandırma sırasında kötücül yazılımı anında algılayabilir ve uygulamaları kurulurken veya güncellenirken tarar
-- Tamamen çevrimdışı: internet yalnızca imza veri tabanlarını indirmek için kullanılır, dosyalar asla aygıtınızdan çıkmaz
+- Varsayılan olarak tamamen çevrimdışı: internet yalnızca imza veri tabanlarını indirmek için kullanılır, dosyalar asla aygıtınızdan çıkmaz (isteğe bağlı, varsayılan olarak kapalı çevrimiçi NSRL sorgusu yalnızca az önce algılanan dosyanın SHA-256 değerini gönderir, dosyanın kendisini asla)
 - İsteğe bağlı otomatik veri tabanı güncellemeleri: ayarlanabilir sıklık (6 saatten haftada bire) ve ağ (varsayılan olarak yalnızca Wi-Fi, mobil veri isteğe bağlı), yalnızca sunucuda daha yeni bir dosya varsa indirir (HTTP 304)
 - Kalıcılık: açılışta/güncellemede otomatik olarak yeniden başlar
 - Minik kod tabanı: 1000 sloc'tan az olduğundan, temel programlama deneyimi olan biri bile denetleyebilir
@@ -174,7 +177,7 @@ Teknik ayrıntılar
 -------
 - `ACCESS_NETWORK_STATE`: veri tabanları güncellenmeden önce bir ağın kullanılabilir olup olmadığını denetler.
 - `FOREGROUND_SERVICE` ve `FOREGROUND_SERVICE_SPECIAL_USE`: gerçek zamanlı tarama için kullanılır.
-- `INTERNET`: veri tabanlarını indirmek ve güncellemek.
+- `INTERNET`: veri tabanlarını indirmek ve güncellemek, ayrıca isteğe bağlı çevrimiçi NSRL sorgusu.
 - `MANAGE_EXTERNAL_STORAGE`: taramada kötücül dosyaları okumak ve enfekte dosyaları silmek için kullanılır.
 - `WRITE_EXTERNAL_STORAGE` ve `READ_EXTERNAL_STORAGE`: eski Android sürümlerinde enfekte dosyaları taramak ve kaldırmak için kullanılır.
 - `QUERY_ALL_PACKAGES`: kötücül uygulamaları taramak için kullanılır.
@@ -210,6 +213,7 @@ Katkıda bulunanlar
 - Ek veri tabanları için Uluslararası Af Örgütü (CC BY 2.0)
 - Ek veri tabanları için Echap (CC BY 4.0)
 - Ek veri tabanları için MalwareBazaar (CC0)
+- İsteğe bağlı çevrimiçi NSRL sorgusunun API'si için HashScanner
 - RecursiveFileObserver.java (GPL-3.0-or-later): Daniel Gultsch, ownCloud Inc., Bartek Przybylski
 - GPGDetachedSignatureVerifier.java (GPL-2.0-or-later): Federico Fissore, Arduino LLC
 - Uygulama afişi/öne çıkan grafik ve çeşitli ince ayarlar için Petra Mirelli.

@@ -231,7 +231,24 @@
     <string name="nsrl_removed">NSRL リストを削除しました</string>
     <string name="nsrl_import_empty">このファイルに SHA-256 が見つかりませんでした</string>
     <string name="nsrl_imported_truncated">%d 件のフィンガープリントをインポートしました（リストは上限で切り捨てられました）</string>
-    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Hypatia#import-the-nsrl-whitelist-optional</string>
+    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Asclepios/blob/stable/README.md#import-the-nsrl-whitelist-optional</string>
+
+    <string name="nsrl_online_toggle">NSRL オンライン照会</string>
+    <string name="nsrl_online_toggle_sub">検出されたファイルが NIST の NSRL に載っているか HashScanner に問い合わせます</string>
+    <string name="nsrl_online_key_title">HashScanner API キー</string>
+    <string name="nsrl_online_key_none">未設定</string>
+    <string name="nsrl_online_key_message">任意です。hashscanner.com で無料アカウントを作成するとキーを取得できます。キーはこの端末に暗号化して保存され、この照会にのみ使われます。</string>
+    <string name="nsrl_online_consent">ファイルが検出されると、その SHA-256 フィンガープリント（ファイル自体は送信しません）が https で api.hashscanner.com に送られ、あなたの IP アドレスとキーが先方から見えます。何も検出されない間は何も送信されません。一致は NSRL に登録されているという意味にすぎず、安全という意味ではありません。検出はメモ付きでリストに残ります。</string>
+    <string name="nsrl_online_needs_key">先に HashScanner の API キーを入力してください</string>
+    <string name="nsrl_online_test">テスト</string>
+    <string name="nsrl_online_test_ok">キーが受け付けられました</string>
+    <string name="nsrl_online_test_401">API キーが無効です</string>
+    <string name="nsrl_online_test_403">HashScanner のサブスクリプションが有効ではありません</string>
+    <string name="nsrl_online_test_429">リクエスト制限または月間クォータに達しました</string>
+    <string name="nsrl_online_test_net">HashScanner に接続できませんでした</string>
+    <string name="nsrl_online_save_failed">キーを安全に保存できませんでした</string>
+    <string name="threat_reason_nsrl">NIST NSRL に登録済み: %s。安全という意味ではありません。削除や無視の前に確認してください。</string>
+    <string name="notification_nsrl">NIST NSRL に登録済み: %s</string>
     <string name="menu_scan_folder">フォルダーをスキャン…</string>
     <string name="menu_scan_file">ファイルをスキャン…</string>
     <string name="scan_pick_folder">フォルダーをスキャン中: %1$s</string>

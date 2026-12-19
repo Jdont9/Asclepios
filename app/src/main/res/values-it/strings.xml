@@ -223,7 +223,24 @@
     <string name="nsrl_removed">Elenco NSRL rimosso</string>
     <string name="nsrl_import_empty">Nessun SHA-256 trovato in questo file</string>
     <string name="nsrl_imported_truncated">%d impronte importate (l\'elenco è stato troncato al limite)</string>
-    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Hypatia/blob/main/README.it.md#nsrl</string>
+    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Asclepios/blob/stable/README.it.md#importare-la-whitelist-nsrl-facoltativo</string>
+
+    <string name="nsrl_online_toggle">Ricerca NSRL online</string>
+    <string name="nsrl_online_toggle_sub">Chiede a HashScanner se un file rilevato è noto all\'NSRL del NIST</string>
+    <string name="nsrl_online_key_title">Chiave API di HashScanner</string>
+    <string name="nsrl_online_key_none">Non impostata</string>
+    <string name="nsrl_online_key_message">Facoltativo. Crea un account gratuito su hashscanner.com per ottenere una chiave. Viene salvata cifrata su questo dispositivo e usata solo per questa ricerca.</string>
+    <string name="nsrl_online_consent">Quando viene rilevato un file, la sua impronta SHA-256 (mai il file) viene inviata via https a api.hashscanner.com, che vede il tuo indirizzo IP e la tua chiave. Non viene inviato nulla finché non viene rilevato nulla. Una corrispondenza significa solo che il file è catalogato nell\'NSRL, non che sia sicuro: il rilevamento resta nell\'elenco, con una nota.</string>
+    <string name="nsrl_online_needs_key">Inserisci prima la tua chiave API di HashScanner</string>
+    <string name="nsrl_online_test">Prova</string>
+    <string name="nsrl_online_test_ok">Chiave accettata</string>
+    <string name="nsrl_online_test_401">Chiave API non valida</string>
+    <string name="nsrl_online_test_403">Abbonamento HashScanner non attivo</string>
+    <string name="nsrl_online_test_429">Limite di richieste o quota mensile raggiunti</string>
+    <string name="nsrl_online_test_net">Impossibile raggiungere HashScanner</string>
+    <string name="nsrl_online_save_failed">Impossibile salvare la chiave in modo sicuro</string>
+    <string name="threat_reason_nsrl">Noto all\'NSRL del NIST: %s. Questo non lo rende sicuro: controlla prima di eliminarlo o ignorarlo.</string>
+    <string name="notification_nsrl">Noto all\'NSRL del NIST: %s</string>
     <string name="menu_scan_folder">Scansiona una cartella…</string>
     <string name="menu_scan_file">Scansiona un file…</string>
     <string name="scan_pick_folder">Scansione della cartella: %1$s</string>

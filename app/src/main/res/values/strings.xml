@@ -234,7 +234,24 @@
     <string name="nsrl_removed">NSRL list removed</string>
     <string name="nsrl_import_empty">No SHA-256 found in this file</string>
     <string name="nsrl_imported_truncated">%d fingerprints imported (the list was cut at the limit)</string>
-    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Hypatia#import-the-nsrl-whitelist-optional</string>
+    <string name="nsrl_tutorial_url">https://github.com/Jdont9/Asclepios/blob/stable/README.md#import-the-nsrl-whitelist-optional</string>
+
+    <string name="nsrl_online_toggle">NSRL online lookup</string>
+    <string name="nsrl_online_toggle_sub">Asks HashScanner if a detected file is known to the NIST NSRL</string>
+    <string name="nsrl_online_key_title">HashScanner API key</string>
+    <string name="nsrl_online_key_none">Not set</string>
+    <string name="nsrl_online_key_message">Optional. Create a free account on hashscanner.com to get a key. It is stored encrypted on this device and only used for this lookup.</string>
+    <string name="nsrl_online_consent">When a file is detected, its SHA-256 fingerprint (never the file itself) is sent over https to api.hashscanner.com, which sees your IP address and your key. Nothing is sent while nothing is detected. A match only means the file is cataloged in the NSRL, not that it is safe: the detection stays in the list, with a note.</string>
+    <string name="nsrl_online_needs_key">Enter your HashScanner API key first</string>
+    <string name="nsrl_online_test">Test</string>
+    <string name="nsrl_online_test_ok">Key accepted</string>
+    <string name="nsrl_online_test_401">Invalid API key</string>
+    <string name="nsrl_online_test_403">HashScanner subscription inactive</string>
+    <string name="nsrl_online_test_429">Rate limit or monthly quota reached</string>
+    <string name="nsrl_online_test_net">Could not reach HashScanner</string>
+    <string name="nsrl_online_save_failed">Could not store the key securely</string>
+    <string name="threat_reason_nsrl">Known to the NIST NSRL: %s. This does not make it safe: check before deleting or ignoring.</string>
+    <string name="notification_nsrl">Known to the NIST NSRL: %s</string>
 
     <string name="menu_scan_folder">Scan a folder…</string>
     <string name="menu_scan_file">Scan a file…</string>

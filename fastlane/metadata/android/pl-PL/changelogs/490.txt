@@ -1,0 +1,1 @@
+4.9.0: nowe opcjonalne wyszukiwanie NSRL online (wymaga klucza API HashScanner, domyślnie wyłączone): wysyłany jest tylko SHA-256 świeżo wykrytego pliku, a dopasowanie dodaje adnotację bez ukrywania wykrycia. Poprawiono link do samouczka NSRL.
