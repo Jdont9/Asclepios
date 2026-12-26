@@ -345,4 +345,16 @@
     <string name="settings_secure_screens">Блокировать скриншоты</string>
     <string name="settings_secure_screens_sub">Скрывает приложение в списке недавних и блокирует скриншоты (пути и названия приложений остаются закрытыми)</string>
     <string name="custom_server_https_only">Используйте адрес https:// (http:// принимается только для серверов .onion)</string>
+    <string name="link_check_title">Проверка ссылки</string>
+    <string name="link_check_listed">%1$s есть в списке вредоносных доменов. Не открывайте эту ссылку.</string>
+    <string name="link_check_not_listed">%1$s нет в локальном списке. Это не доказывает, что ссылка безопасна.</string>
+    <string name="link_check_no_database">База доменов недоступна: не удалось проверить %1$s. Сначала загрузите базы данных.</string>
+    <string name="link_check_virustotal">Открыть VirusTotal</string>
+    <string name="link_check_no_browser">Нет доступного веб-браузера.</string>
+    <string name="menu_scan_link">Проверить ссылку</string>
+    <string name="link_input_hint">Адрес ссылки (URL)</string>
+    <string name="link_input_invalid">Действительный веб-адрес не найден.</string>
+    <string name="update_databases_action">Обновить базы данных</string>
+    <string name="manifest_r_hidden_payload">Код, замаскированный под изображение или файл данных</string>
+    <string name="manifest_r_missing_code">Объявленные компоненты отсутствуют в коде (возможен упаковщик)</string>
 </resources>

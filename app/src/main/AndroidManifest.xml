@@ -68,6 +68,7 @@
             android:label="@string/settings_title" />
         <activity
             android:name=".ShareScanner"
+            android:theme="@style/Theme.Asclepios.Share"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.SEND" />
@@ -80,6 +81,12 @@
                 <data android:mimeType="*/*" />
             </intent-filter>
         </activity>
+
+        <activity
+            android:name=".LinkCheckActivity"
+            android:excludeFromRecents="true"
+            android:theme="@style/Theme.Asclepios.Share"
+            android:exported="false" />
 
         <service
             android:name=".MalwareScannerService"

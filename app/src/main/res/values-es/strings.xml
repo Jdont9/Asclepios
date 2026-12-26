@@ -345,4 +345,16 @@
     <string name="settings_secure_screens">Bloquear capturas de pantalla</string>
     <string name="settings_secure_screens_sub">Oculta la app en la lista de apps recientes y bloquea las capturas de pantalla (las rutas y los nombres de apps son privados)</string>
     <string name="custom_server_https_only">Use una dirección https:// (http:// solo se acepta para servidores .onion)</string>
+    <string name="link_check_title">Comprobación de enlace</string>
+    <string name="link_check_listed">%1$s está en la lista de dominios maliciosos. No abra este enlace.</string>
+    <string name="link_check_not_listed">%1$s no está en la lista local. Esto no demuestra que el enlace sea seguro.</string>
+    <string name="link_check_no_database">La base de dominios no está disponible: no se pudo comprobar %1$s. Descargue primero las bases de datos.</string>
+    <string name="link_check_virustotal">Abrir VirusTotal</string>
+    <string name="link_check_no_browser">No hay ningún navegador web disponible.</string>
+    <string name="menu_scan_link">Analizar un enlace</string>
+    <string name="link_input_hint">Dirección del enlace (URL)</string>
+    <string name="link_input_invalid">No se encontró ninguna dirección web válida.</string>
+    <string name="update_databases_action">Actualizar las bases de datos</string>
+    <string name="manifest_r_hidden_payload">Código disfrazado de imagen o archivo de datos</string>
+    <string name="manifest_r_missing_code">Componentes declarados pero ausentes del código (posible empaquetador)</string>
 </resources>

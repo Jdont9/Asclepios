@@ -341,4 +341,16 @@
     <string name="settings_secure_screens">Screenshots blockieren</string>
     <string name="settings_secure_screens_sub">Blendet die App in der Liste der zuletzt verwendeten Apps aus und blockiert Screenshots (Pfade und App-Namen bleiben privat)</string>
     <string name="custom_server_https_only">Verwenden Sie eine https://-Adresse (http:// wird nur für .onion-Server akzeptiert)</string>
+    <string name="link_check_title">Link-Prüfung</string>
+    <string name="link_check_listed">%1$s steht auf der Liste schädlicher Domains. Öffnen Sie diesen Link nicht.</string>
+    <string name="link_check_not_listed">%1$s steht nicht auf der lokalen Liste. Das beweist nicht, dass der Link sicher ist.</string>
+    <string name="link_check_no_database">Die Domain-Datenbank ist nicht verfügbar: %1$s konnte nicht geprüft werden. Laden Sie zuerst die Datenbanken herunter.</string>
+    <string name="link_check_virustotal">VirusTotal öffnen</string>
+    <string name="link_check_no_browser">Kein Webbrowser verfügbar.</string>
+    <string name="menu_scan_link">Link prüfen</string>
+    <string name="link_input_hint">Linkadresse (URL)</string>
+    <string name="link_input_invalid">Keine gültige Webadresse gefunden.</string>
+    <string name="update_databases_action">Datenbanken aktualisieren</string>
+    <string name="manifest_r_hidden_payload">Als Bild oder Datendatei getarnter Code</string>
+    <string name="manifest_r_missing_code">Deklarierte Komponenten fehlen im Code (möglicher Packer)</string>
 </resources>

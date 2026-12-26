@@ -349,4 +349,16 @@
     <string name="settings_secure_screens">Blokovať snímky obrazovky</string>
     <string name="settings_secure_screens_sub">Skryje aplikáciu v zozname nedávnych aplikácií a zablokuje snímky obrazovky (cesty a názvy aplikácií zostanú súkromné)</string>
     <string name="custom_server_https_only">Použite adresu https:// (http:// sa prijíma len pre servery .onion)</string>
+    <string name="link_check_title">Kontrola odkazu</string>
+    <string name="link_check_listed">%1$s je na zozname škodlivých domén. Tento odkaz neotvárajte.</string>
+    <string name="link_check_not_listed">%1$s nie je v miestnom zozname. To nedokazuje, že je odkaz bezpečný.</string>
+    <string name="link_check_no_database">Databáza domén nie je dostupná: %1$s nebolo možné skontrolovať. Najprv stiahnite databázy.</string>
+    <string name="link_check_virustotal">Otvoriť VirusTotal</string>
+    <string name="link_check_no_browser">Nie je dostupný žiadny webový prehliadač.</string>
+    <string name="menu_scan_link">Skontrolovať odkaz</string>
+    <string name="link_input_hint">Adresa odkazu (URL)</string>
+    <string name="link_input_invalid">Nenašla sa platná webová adresa.</string>
+    <string name="update_databases_action">Aktualizovať databázy</string>
+    <string name="manifest_r_hidden_payload">Kód maskovaný ako obrázok alebo dátový súbor</string>
+    <string name="manifest_r_missing_code">Deklarované komponenty v kóde chýbajú (možný packer)</string>
 </resources>

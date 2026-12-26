@@ -1,6 +1,6 @@
 > [!WARNING]
 > ### Bu, DivestOS'un [özgün](https://github.com/Divested-Mobile/Hypatia) (terk edilmiş) uygulamasının bir çatalıdır (fork).
-> ### Bu depo ([Jdont9/Hypatia](https://github.com/Jdont9/Hypatia)), [MaintainTeam/Hypatia](https://github.com/MaintainTeam/Hypatia) projesinin kişisel çatalım olan **Asclépios AV**'dir, bkz. [Bu çataldaki değişiklikler](#bu-%C3%A7ataldaki-de%C4%9Fi%C5%9Fiklikler-490).
+> ### Bu depo ([Jdont9/Asclepios](https://github.com/Jdont9/Asclepios)), [MaintainTeam/Hypatia](https://github.com/MaintainTeam/Hypatia) projesinin kişisel çatalım olan **Asclépios AV**'dir, bkz. [Bu çataldaki değişiklikler](#bu-%C3%A7ataldaki-de%C4%9Fi%C5%9Fiklikler-490).
 
 ![Afiş](./fastlane/metadata/android/en-US/images/featureGraphic.png)
 
@@ -27,10 +27,12 @@ Yapay zekâ desteği
 Bu çatalın kodunu yazmak ve güncellemek, ayrıca dizelerini ve README dosyalarını çevirmek için [Claude](https://claude.ai) (Anthropic'in yapay zekâ asistanı) kullanıyorum. Bu şekilde yapılan çeviriler ana dili konuşanlarca gözden geçirilmemiş olabilir: düzeltmeler memnuniyetle karşılanır.
 
 <a id="changes"></a>
-Bu çataldaki değişiklikler (4.9.0)
+Bu çataldaki değişiklikler (4.9.1)
 ----------------------------------
-Asclépios AV (uygulama kimliği `fr.jd.asclepios`), kendisi de terk edilmiş [Divested-Mobile/Hypatia](https://github.com/Divested-Mobile/Hypatia) uygulamasının çatalı olan [MaintainTeam/Hypatia](https://github.com/MaintainTeam/Hypatia) projesinin [kişisel çatalım](https://github.com/Jdont9/Hypatia)'dır. İmzalı APK'lar [sürümler sayfasındadır](https://github.com/Jdont9/Hypatia/releases). Özgün `stable` (3.18) ile karşılaştırıldığında:
+Asclépios AV (uygulama kimliği `fr.jd.asclepios`), kendisi de terk edilmiş [Divested-Mobile/Hypatia](https://github.com/Divested-Mobile/Hypatia) uygulamasının çatalı olan [MaintainTeam/Hypatia](https://github.com/MaintainTeam/Hypatia) projesinin [kişisel çatalım](https://github.com/Jdont9/Asclepios)'dır. İmzalı APK'lar [sürümler sayfasındadır](https://github.com/Jdont9/Asclepios/releases). Özgün `stable` (3.18) ile karşılaştırıldığında:
 
+- **Bağlantı denetimi ve elle güncelleme (4.9.1):** alan adını yerel veri tabanında denetlemek için bir bağlantıyı Asclépios ile paylaşın veya ana ekran menüsünden *Bağlantı tara* seçeneğini kullanın (erişilebilirlik izni gerekmez, hiçbir şey gönderilmez). Sonuç ekranından alan adının VirusTotal sayfası tarayıcınızda açılabilir. Yalnızca alan adı denetlenir; kısaltılmış bağlantılar ve yönlendirmeler izlenmez. Ana ekranda son güncelleme kutusunun simgesine dokunmak artık veri tabanlarını, güncelleme ayarlarında izin verilen ağlarda günceller.
+- **Gizli kod belirtileri (4.9.1):** APK dosyaları ve bilinen bir mağazadan gelmeyen yüklü uygulamalar, resim veya veri dosyası gibi gizlenmiş kod ve bildirildiği hâlde DEX kodunda bulunmayan bileşenler (olası paketleyici) açısından incelenir. Meşru uygulamalar da paketleyici kullandığından bunlar yalnızca risk puanını artırır.
 - **Çeviriler (tüm diller tamam):** uygulamanın tüm dizeleri artık 27 dilin tamamında çevrilmiştir (Afrikaanca, Arapça, Bulgarca, Basitleştirilmiş ve Geleneksel Çince, Hırvatça, Çekçe, Estonca, Fince, Fransızca, Galiçyaca, Almanca, Yunanca, İbranice, Endonezce, İtalyanca, Japonca, Lehçe, Portekizce ve Brezilya Portekizcesi, Romence, Rusça, Slovakça, İspanyolca, Tamilce, Türkçe, Ukraynaca); çoğunda 323 dizenin yalnızca 80 ile 95'i çevrilmişti. Çeviri rozeti artık özgün Hypatia'nın Weblate projesi yerine bu depodan üretilir (`graphics/translation-status.png`) ve IzzyOnDroid rozeti (özgün Hypatia) kaldırıldı. README Fransızca, Almanca, İspanyolca, İtalyanca, Lehçe ve Türkçe olarak mevcuttur ve bununla eşzamanlı tutulur.
 - **Çevrimiçi NSRL sorgusu (4.9.0, isteğe bağlı, varsayılan olarak kapalı, ek pil tüketimi yok):** Ayarlar → Gelişmiş → *Çevrimiçi NSRL sorgusu*, az önce algılanan bir dosyanın NIST NSRL'de kayıtlı olup olmadığını (1,5 milyardan fazla bilinen dosya özeti) [HashScanner](https://www.hashscanner.com/api) API'sine sorar; içe aktarılacak bir şey yoktur. Kendi HashScanner API anahtarınız gerekir (ücretsiz hesap yeterlidir); anahtar Android Keystore ile şifrelenerek saklanır ve bir *Sına* düğmesi onu denetler. Https üzerinden yalnızca imza veri tabanlarının az önce işaretlediği dosyanın SHA-256 değeri gönderilir (dosyanın kendisi asla, hiçbir şey algılanmıyorsa da hiçbir şey gönderilmez). Yanıtlar sonraki taramalar için cihazda saklanır, 429 (istek sınırı veya aylık kota) sorguları bir süre durdurur ve Tor/Orbot ayarına uyulur. Bir eşleşme dosyayı beyaz listeye **almaz**, çünkü NSRL yalnızca “kayıtlı” der, “güvenli” demez: algılama listede ve bildirimde kalır; karar vermenize yardımcı olmak için “NIST NSRL'de biliniyor: …” satırı eklenir. Ayrıca uygulamadaki NSRL öğreticisi bağlantısı da düzeltildi; öğreticiyi açmıyordu.
 - **Geçici indirme dosyaları (4.8.2):** APK izleyici, indirme sırasında `.pending-` ile başlayan Android dosyalarını atlayarak erken APK denetimi bildirimlerini önler. Son dosya, bir dosya olayı alındığında hâlâ denetlenebilir; gerçek zamanlı kötü amaçlı yazılım taraması değişmez. `.part` veya `.crdownload` ile biten dosyalar da yüklenebilir APK olarak değerlendirilmez.
@@ -117,7 +119,6 @@ NSRL'de «bilinen», kataloglanmış demektir, garantili güvenli demek değildi
 - Varsayılan olarak tamamen çevrimdışı: internet yalnızca imza veri tabanlarını indirmek için kullanılır, dosyalar asla aygıtınızdan çıkmaz (isteğe bağlı, varsayılan olarak kapalı çevrimiçi NSRL sorgusu yalnızca az önce algılanan dosyanın SHA-256 değerini gönderir, dosyanın kendisini asla)
 - İsteğe bağlı otomatik veri tabanı güncellemeleri: ayarlanabilir sıklık (6 saatten haftada bire) ve ağ (varsayılan olarak yalnızca Wi-Fi, mobil veri isteğe bağlı), yalnızca sunucuda daha yeni bir dosya varsa indirir (HTTP 304)
 - Kalıcılık: açılışta/güncellemede otomatik olarak yeniden başlar
-- Minik kod tabanı: 1000 sloc'tan az olduğundan, temel programlama deneyimi olan biri bile denetleyebilir
 - Asgari bağımlılık: uygulama kitaplıkları yalnızca gerektiğinde kullanır
 - İmza veri tabanları kullanıcının isteğine göre etkinleştirilebilir/devre dışı bırakılabilir
 

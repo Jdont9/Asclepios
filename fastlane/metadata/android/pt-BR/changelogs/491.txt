@@ -1,0 +1,1 @@
+4.9.1: verifique um link (compartilhando com o Asclépios ou em “Verificar um link”) na base local e, se quiser, abra o VirusTotal. Toque no ícone da última atualização para atualizar os bancos de dados. A análise de APK detecta código disfarçado e componentes ausentes.

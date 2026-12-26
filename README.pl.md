@@ -1,6 +1,6 @@
 > [!WARNING]
 > ### To jest fork [oryginalnej](https://github.com/Divested-Mobile/Hypatia) (porzuconej) aplikacji DivestOS.
-> ### To repozytorium ([Jdont9/Hypatia](https://github.com/Jdont9/Hypatia)) to **Asclépios AV**, mój osobisty fork [MaintainTeam/Hypatia](https://github.com/MaintainTeam/Hypatia), zobacz [Zmiany w tym forku](#zmiany-w-tym-forku-490).
+> ### To repozytorium ([Jdont9/Asclepios](https://github.com/Jdont9/Asclepios)) to **Asclépios AV**, mój osobisty fork [MaintainTeam/Hypatia](https://github.com/MaintainTeam/Hypatia), zobacz [Zmiany w tym forku](#zmiany-w-tym-forku-490).
 
 ![Baner](./fastlane/metadata/android/en-US/images/featureGraphic.png)
 
@@ -27,10 +27,12 @@ Pomoc sztucznej inteligencji
 Używam [Claude](https://claude.ai) (asystenta AI firmy Anthropic) do pisania i aktualizowania kodu tego forka oraz do tłumaczenia jego ciągów i plików README. Tak wykonane tłumaczenia mogły nie zostać sprawdzone przez rodzimych użytkowników języka: poprawki są mile widziane.
 
 <a id="changes"></a>
-Zmiany w tym forku (4.9.0)
+Zmiany w tym forku (4.9.1)
 --------------------------
-Asclépios AV (identyfikator aplikacji `fr.jd.asclepios`) to [mój osobisty fork](https://github.com/Jdont9/Hypatia) projektu [MaintainTeam/Hypatia](https://github.com/MaintainTeam/Hypatia), który sam jest forkiem porzuconej aplikacji [Divested-Mobile/Hypatia](https://github.com/Divested-Mobile/Hypatia). Podpisane pliki APK są na [stronie wydań](https://github.com/Jdont9/Hypatia/releases). W porównaniu z oryginalną gałęzią `stable` (3.18):
+Asclépios AV (identyfikator aplikacji `fr.jd.asclepios`) to [mój osobisty fork](https://github.com/Jdont9/Asclepios) projektu [MaintainTeam/Hypatia](https://github.com/MaintainTeam/Hypatia), który sam jest forkiem porzuconej aplikacji [Divested-Mobile/Hypatia](https://github.com/Divested-Mobile/Hypatia). Podpisane pliki APK są na [stronie wydań](https://github.com/Jdont9/Asclepios/releases). W porównaniu z oryginalną gałęzią `stable` (3.18):
 
+- **Sprawdzanie linków i ręczna aktualizacja (4.9.1):** udostępnij link do Asclépios lub wybierz *Sprawdź link* w menu ekranu głównego, aby sprawdzić jego domenę w lokalnej bazie (bez uprawnienia ułatwień dostępu, nic nie jest wysyłane). Z wyniku można otworzyć w przeglądarce stronę domeny w VirusTotal. Sprawdzana jest tylko domena; skrócone linki i przekierowania nie są śledzone. Dotknięcie ikony na kafelku ostatniej aktualizacji aktualizuje teraz bazy danych, w sieciach dozwolonych w ustawieniach aktualizacji.
+- **Oznaki ukrytego kodu (4.9.1):** pliki APK oraz zainstalowane aplikacje spoza znanych sklepów są sprawdzane pod kątem kodu udającego obraz lub plik danych oraz komponentów zadeklarowanych, lecz nieobecnych w kodzie DEX (możliwy packer). Zwiększają tylko ocenę ryzyka, bo z packerów korzystają też uczciwe aplikacje.
 - **Tłumaczenia (wszystkie języki kompletne):** wszystkie ciągi aplikacji są teraz przetłumaczone na wszystkie 27 języków (afrikaans, arabski, bułgarski, chiński uproszczony i tradycyjny, chorwacki, czeski, estoński, fiński, francuski, galicyjski, niemiecki, grecki, hebrajski, indonezyjski, włoski, japoński, polski, portugalski i portugalski brazylijski, rumuński, rosyjski, słowacki, hiszpański, tamilski, turecki, ukraiński), zamiast 80–95 z 323 ciągów w większości z nich. Odznaka tłumaczeń jest teraz generowana z tego repozytorium (`graphics/translation-status.png`), a nie z projektu Weblate oryginalnej Hypatii, a odznakę IzzyOnDroid (oryginalna Hypatia) usunięto. README jest dostępne po francusku, niemiecku, hiszpańsku, włosku, polsku i turecku i jest synchronizowane z niniejszym.
 - **Wyszukiwanie NSRL online (4.9.0, opcjonalne, domyślnie wyłączone, bez dodatkowego zużycia baterii):** Ustawienia → Zaawansowane → *Wyszukiwanie NSRL online* pyta API [HashScanner](https://www.hashscanner.com/api), czy świeżo wykryty plik jest skatalogowany w NSRL NIST (ponad 1,5 mld skrótów znanych plików), bez niczego do importowania. Potrzebny jest Twój własny klucz API HashScanner (wystarczy darmowe konto), przechowywany zaszyfrowany w Android Keystore; przycisk *Testuj* go sprawdza. Przez https wysyłany jest tylko SHA-256 pliku, który bazy sygnatur właśnie oznaczyły (nigdy sam plik, a dopóki nic nie zostanie wykryte, nie jest wysyłane nic). Odpowiedzi są zapamiętywane na urządzeniu na potrzeby kolejnych skanów, kod 429 (limit żądań lub miesięczny limit) wstrzymuje zapytania na pewien czas, a ustawienie Tor/Orbot jest respektowane. Dopasowanie **nie** dodaje pliku do białej listy, bo NSRL mówi tylko „skatalogowany”, a nie „bezpieczny”: wykrycie pozostaje na liście i w powiadomieniu, z linią „Znany w NSRL NIST: …”, która pomaga zdecydować. Poprawiono też link do samouczka NSRL w aplikacji, który nie otwierał samouczka.
 - **Pliki tymczasowe pobierania (4.8.2):** monitorowanie APK pomija podczas pobierania pliki Androida zaczynające się od `.pending-`, co zapobiega przedwczesnym powiadomieniom o kontroli APK. Plik końcowy nadal może zostać sprawdzony po otrzymaniu zdarzenia pliku; skanowanie antywirusowe w czasie rzeczywistym pozostaje bez zmian. Pliki kończące się na `.part` lub `.crdownload` również nie są traktowane jako instalowalne pliki APK.
@@ -117,7 +119,6 @@ Funkcje
 - Domyślnie całkowicie offline: internet służy tylko do pobierania baz sygnatur, pliki nigdy nie opuszczają urządzenia (opcjonalne, domyślnie wyłączone wyszukiwanie NSRL online wysyła tylko SHA-256 świeżo wykrytego pliku, nigdy sam plik)
 - Opcjonalne automatyczne aktualizacje baz danych: konfigurowalna częstotliwość (od 6 h do raz w tygodniu) i sieć (domyślnie tylko Wi-Fi, dane komórkowe opcjonalnie), pobiera tylko, jeśli serwer ma nowszy plik (HTTP 304)
 - Trwałość: automatycznie uruchamia się ponownie po starcie/aktualizacji systemu
-- Malutki kod: mając poniżej 1000 sloc, może go zbadać nawet ktoś z podstawową znajomością programowania
 - Minimalne zależności: aplikacja używa bibliotek tylko wtedy, gdy to konieczne
 - Bazy sygnatur można włączać/wyłączać według życzenia użytkownika
 

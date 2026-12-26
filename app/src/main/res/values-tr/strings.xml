@@ -345,4 +345,16 @@
     <string name="settings_secure_screens">Ekran görüntülerini engelle</string>
     <string name="settings_secure_screens_sub">Uygulamayı son uygulamalar listesinde gizler ve ekran görüntülerini engeller (yollar ve uygulama adları gizlidir)</string>
     <string name="custom_server_https_only">Bir https:// adresi kullanın (http:// yalnızca .onion sunucuları için kabul edilir)</string>
+    <string name="link_check_title">Bağlantı denetimi</string>
+    <string name="link_check_listed">%1$s zararlı alan adları listesinde. Bu bağlantıyı açmayın.</string>
+    <string name="link_check_not_listed">%1$s yerel listede yok. Bu, bağlantının güvenli olduğunu kanıtlamaz.</string>
+    <string name="link_check_no_database">Alan adı veri tabanı kullanılamıyor: %1$s denetlenemedi. Önce veri tabanlarını indirin.</string>
+    <string name="link_check_virustotal">VirusTotal’ı aç</string>
+    <string name="link_check_no_browser">Kullanılabilir web tarayıcısı yok.</string>
+    <string name="menu_scan_link">Bağlantı tara</string>
+    <string name="link_input_hint">Bağlantı adresi (URL)</string>
+    <string name="link_input_invalid">Geçerli bir web adresi bulunamadı.</string>
+    <string name="update_databases_action">Veri tabanlarını güncelle</string>
+    <string name="manifest_r_hidden_payload">Resim veya veri dosyası gibi gizlenmiş kod</string>
+    <string name="manifest_r_missing_code">Bildirilen bileşenler kodda yok (paketleyici olabilir)</string>
 </resources>

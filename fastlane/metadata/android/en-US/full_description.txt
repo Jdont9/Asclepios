@@ -1,5 +1,4 @@
-<p>Hypatia is the worlds first FOSS malware scanner for Android. It is powered by ClamAV style signature databases.</p>
-<p>This is a fork of the original (and discontinued) app</p>
+<p>Asclépios AV is a free and open source malware scanner for Android, a fork of Hypatia. It is powered by ClamAV style signature databases.</p>
 
 <b>Features</b>
 <ul>
@@ -10,7 +9,6 @@
 <li>Realtime scanner: can detect malware in realtime on write/rename in internal storage</li>
 <li>Completely offline: Internet is only used to download signature databases, files will never ever leave your device</li>
 <li>Persistence: will automatically restart on boot/update</li>
-<li>Tiny codebase: coming in at under 1000 sloc, it can be audited by even someone with basic programming experience</li>
 <li>Minimal dependencies: the app only uses libraries when necessary</li>
 <li>Signature databases can be enabled/disabled at the users demand</li>
 </ul>

@@ -349,4 +349,16 @@
     <string name="settings_secure_screens">Blokiraj snimke zaslona</string>
     <string name="settings_secure_screens_sub">Sakriva aplikaciju na popisu nedavnih aplikacija i blokira snimke zaslona (putanje i nazivi aplikacija ostaju privatni)</string>
     <string name="custom_server_https_only">Koristite https:// adresu (http:// se prihvaća samo za .onion poslužitelje)</string>
+    <string name="link_check_title">Provjera poveznice</string>
+    <string name="link_check_listed">%1$s nalazi se na popisu zlonamjernih domena. Nemojte otvarati ovu poveznicu.</string>
+    <string name="link_check_not_listed">%1$s nije na lokalnom popisu. To ne dokazuje da je poveznica sigurna.</string>
+    <string name="link_check_no_database">Baza domena nije dostupna: %1$s nije moguće provjeriti. Najprije preuzmite baze podataka.</string>
+    <string name="link_check_virustotal">Otvori VirusTotal</string>
+    <string name="link_check_no_browser">Nema dostupnog web-preglednika.</string>
+    <string name="menu_scan_link">Skeniraj poveznicu</string>
+    <string name="link_input_hint">Adresa poveznice (URL)</string>
+    <string name="link_input_invalid">Nije pronađena valjana web-adresa.</string>
+    <string name="update_databases_action">Ažuriraj baze podataka</string>
+    <string name="manifest_r_hidden_payload">Kod prikriven kao slika ili podatkovna datoteka</string>
+    <string name="manifest_r_missing_code">Deklarirane komponente nedostaju u kodu (mogući packer)</string>
 </resources>

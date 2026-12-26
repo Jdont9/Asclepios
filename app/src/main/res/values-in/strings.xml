@@ -341,4 +341,16 @@
     <string name="settings_secure_screens">Blokir tangkapan layar</string>
     <string name="settings_secure_screens_sub">Menyembunyikan aplikasi di daftar aplikasi terbaru dan memblokir tangkapan layar (jalur dan nama aplikasi bersifat pribadi)</string>
     <string name="custom_server_https_only">Gunakan alamat https:// (http:// hanya diterima untuk server .onion)</string>
+    <string name="link_check_title">Pemeriksaan tautan</string>
+    <string name="link_check_listed">%1$s ada dalam daftar domain berbahaya. Jangan buka tautan ini.</string>
+    <string name="link_check_not_listed">%1$s tidak ada dalam daftar lokal. Ini tidak membuktikan bahwa tautan tersebut aman.</string>
+    <string name="link_check_no_database">Basis data domain tidak tersedia: %1$s tidak dapat diperiksa. Unduh basis data terlebih dahulu.</string>
+    <string name="link_check_virustotal">Buka VirusTotal</string>
+    <string name="link_check_no_browser">Tidak ada peramban web yang tersedia.</string>
+    <string name="menu_scan_link">Pindai tautan</string>
+    <string name="link_input_hint">Alamat tautan (URL)</string>
+    <string name="link_input_invalid">Tidak ditemukan alamat web yang valid.</string>
+    <string name="update_databases_action">Perbarui basis data</string>
+    <string name="manifest_r_hidden_payload">Kode yang disamarkan sebagai gambar atau berkas data</string>
+    <string name="manifest_r_missing_code">Komponen dideklarasikan tetapi tidak ada dalam kode (mungkin packer)</string>
 </resources>

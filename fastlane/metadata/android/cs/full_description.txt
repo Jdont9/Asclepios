@@ -1,4 +1,4 @@
-<p>Hypatia je první FOSS malware skener na světě. Využívá databáze podpisů ve stylu ClamAV.</p>
+<p>Asclépios AV je svobodný skener malwaru pro Android, fork aplikace Hypatia. Využívá databáze podpisů ve stylu ClamAV.</p>
 
 <b>Funkce</b>
 <ul>
@@ -9,7 +9,6 @@
 <li>Sken v reálném čase: umí detekovat malware v reálném čase při zápisu/přejmenování v interním úložišti</li>
 <li>Kompletně offline: internet je použit pouze pro stažení databází podpisů, soubory nikdy neopustí vaše zařízení</li>
 <li>Perzistence: automaticky se restartuje při spuštění systému / aktualizaci</li>
-<li>Malé množství kódu: s méně než 1000 sloc jej může auditovat kdokoli i se základní znalostí programování</li>
 <li>Minimální závislosti: aplikace používá knihovny pouze, když je to nutné</li>
 <li>Databáze podpisů lze na v aplikaci zapnout/vypnout</li>
 </ul>

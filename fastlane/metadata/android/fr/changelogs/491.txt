@@ -1,0 +1,1 @@
+4.9.1 : analysez un lien (partage vers Asclépios ou « Analyser un lien ») avec la base locale, puis ouvrez VirusTotal si vous le souhaitez. Touchez l’icône de dernière mise à jour pour actualiser les bases. L’analyse des APK repère le code déguisé et les composants absents.

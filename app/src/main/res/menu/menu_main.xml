@@ -13,4 +13,8 @@
         android:id="@+id/mnuScanFile"
         android:title="@string/menu_scan_file"
         app:showAsAction="never" />
+    <item
+        android:id="@+id/mnuScanLink"
+        android:title="@string/menu_scan_link"
+        app:showAsAction="never" />
 </menu>

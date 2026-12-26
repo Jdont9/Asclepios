@@ -341,4 +341,16 @@
     <string name="settings_secure_screens">Blokkeer skermkiekies</string>
     <string name="settings_secure_screens_sub">Versteek die toepassing in die onlangse-toepassings-lys en blokkeer skermkiekies (paaie en toepassingname bly privaat)</string>
     <string name="custom_server_https_only">Gebruik \'n https://-adres (http:// word slegs vir .onion-bedieners aanvaar)</string>
+    <string name="link_check_title">Skakelkontrole</string>
+    <string name="link_check_listed">%1$s is op die lys van kwaadwillige domeine. Moenie hierdie skakel oopmaak nie.</string>
+    <string name="link_check_not_listed">%1$s is nie op die plaaslike lys nie. Dit bewys nie dat die skakel veilig is nie.</string>
+    <string name="link_check_no_database">Die domeindatabasis is nie beskikbaar nie: %1$s kon nie nagegaan word nie. Laai eers die databasisse af.</string>
+    <string name="link_check_virustotal">Maak VirusTotal oop</string>
+    <string name="link_check_no_browser">Geen webblaaier beskikbaar nie.</string>
+    <string name="menu_scan_link">Skandeer ’n skakel</string>
+    <string name="link_input_hint">Skakeladres (URL)</string>
+    <string name="link_input_invalid">Geen geldige webadres gevind nie.</string>
+    <string name="update_databases_action">Werk die databasisse op</string>
+    <string name="manifest_r_hidden_payload">Kode vermom as ’n prent of datalêer</string>
+    <string name="manifest_r_missing_code">Komponente verklaar maar nie in die kode nie (moontlike pakker)</string>
 </resources>

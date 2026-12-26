@@ -1,4 +1,4 @@
-<p>Hypatia to pierwszy w świecie FOSS skaner złośliwego oprogramowania na Androida. Jest oparty o bazy danych sygnatur w stylu ClamAV.</p>
+<p>Asclépios AV to wolny skaner złośliwego oprogramowania na Androida, fork aplikacji Hypatia. Korzysta z baz sygnatur w stylu ClamAV.</p>
 
 <b>Funkcje</b>
 <ul>
@@ -9,7 +9,6 @@
 <li>Skaner w czasie rzeczywistym – może wykrywać złośliwe oprogramowanie podczas nadpisywania/zmian nazw w pamięci wewnętrznej</li>
 <li>Całkowicie offline – Internet wykorzystywany jest jedynie do pobierania baz danych sygnatur, pliki nigdy nie opuszczą Twojego urządzenia</li>
 <li>Trwałość – automatycznie restartuje się po uruchomieniu/aktualizacji</li>
-<li>Niewielki kod – zawiera mniej niż 1000 linii kodu, może zostać zaudytowany nawet przez osobę z podstawową wiedzą o programowaniu</li>
 <li>Minimalne zależności – aplikacja wykorzystuje biblioteki jedynie gdy są potrzebne</li>
 <li>Bazy danych sygnatur mogą być włączone/wyłączone na życzenie użytkownika</li>
 </ul>

@@ -341,4 +341,16 @@
     <string name="settings_secure_screens">حظر لقطات الشاشة</string>
     <string name="settings_secure_screens_sub">يخفي التطبيق في قائمة التطبيقات الأخيرة ويحظر لقطات الشاشة (المسارات وأسماء التطبيقات تبقى خاصة)</string>
     <string name="custom_server_https_only">استخدم عنوان https:// (يُقبل http:// فقط لخوادم .onion)</string>
+    <string name="link_check_title">فحص الرابط</string>
+    <string name="link_check_listed">%1$s موجود في قائمة النطاقات الضارة. لا تفتح هذا الرابط.</string>
+    <string name="link_check_not_listed">%1$s غير موجود في القائمة المحلية. هذا لا يثبت أن الرابط آمن.</string>
+    <string name="link_check_no_database">قاعدة بيانات النطاقات غير متاحة: تعذر فحص %1$s. نزّل قواعد البيانات أولاً.</string>
+    <string name="link_check_virustotal">فتح VirusTotal</string>
+    <string name="link_check_no_browser">لا يوجد متصفح ويب متاح.</string>
+    <string name="menu_scan_link">فحص رابط</string>
+    <string name="link_input_hint">عنوان الرابط (URL)</string>
+    <string name="link_input_invalid">لم يُعثر على عنوان ويب صالح.</string>
+    <string name="update_databases_action">تحديث قواعد البيانات</string>
+    <string name="manifest_r_hidden_payload">شيفرة متنكرة في صورة أو ملف بيانات</string>
+    <string name="manifest_r_missing_code">مكونات معلنة لكنها غير موجودة في الشيفرة (ربما أداة تحزيم)</string>
 </resources>

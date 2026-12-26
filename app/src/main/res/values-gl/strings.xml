@@ -349,4 +349,16 @@
     <string name="settings_secure_screens">Bloquear capturas de pantalla</string>
     <string name="settings_secure_screens_sub">Agocha a aplicación na lista de aplicacións recentes e bloquea as capturas de pantalla (as rutas e os nomes das aplicacións son privados)</string>
     <string name="custom_server_https_only">Use un enderezo https:// (http:// só se acepta para servidores .onion)</string>
+    <string name="link_check_title">Comprobación de ligazón</string>
+    <string name="link_check_listed">%1$s está na lista de dominios maliciosos. Non abra esta ligazón.</string>
+    <string name="link_check_not_listed">%1$s non está na lista local. Isto non demostra que a ligazón sexa segura.</string>
+    <string name="link_check_no_database">A base de dominios non está dispoñible: non se puido comprobar %1$s. Descargue primeiro as bases de datos.</string>
+    <string name="link_check_virustotal">Abrir VirusTotal</string>
+    <string name="link_check_no_browser">Non hai ningún navegador web dispoñible.</string>
+    <string name="menu_scan_link">Analizar unha ligazón</string>
+    <string name="link_input_hint">Enderezo da ligazón (URL)</string>
+    <string name="link_input_invalid">Non se atopou ningún enderezo web válido.</string>
+    <string name="update_databases_action">Actualizar as bases de datos</string>
+    <string name="manifest_r_hidden_payload">Código disfrazado de imaxe ou ficheiro de datos</string>
+    <string name="manifest_r_missing_code">Compoñentes declarados pero ausentes do código (posible empaquetador)</string>
 </resources>

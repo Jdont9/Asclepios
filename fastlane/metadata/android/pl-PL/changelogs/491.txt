@@ -1,0 +1,1 @@
+4.9.1: sprawdź link (udostępniając go do Asclépios lub przez „Sprawdź link”) w lokalnej bazie i w razie potrzeby otwórz VirusTotal. Dotknij ikony ostatniej aktualizacji, aby zaktualizować bazy. Analiza APK wykrywa ukryty kod i brakujące komponenty.

@@ -349,4 +349,16 @@
     <string name="settings_secure_screens">Estä kuvakaappaukset</string>
     <string name="settings_secure_screens_sub">Piilottaa sovelluksen viimeisimpien sovellusten luettelosta ja estää kuvakaappaukset (polut ja sovellusten nimet pysyvät yksityisinä)</string>
     <string name="custom_server_https_only">Käytä https://-osoitetta (http:// hyväksytään vain .onion-palvelimille)</string>
+    <string name="link_check_title">Linkin tarkistus</string>
+    <string name="link_check_listed">%1$s on haitallisten verkkotunnusten luettelossa. Älä avaa tätä linkkiä.</string>
+    <string name="link_check_not_listed">%1$s ei ole paikallisessa luettelossa. Se ei todista, että linkki on turvallinen.</string>
+    <string name="link_check_no_database">Verkkotunnustietokanta ei ole käytettävissä: kohdetta %1$s ei voitu tarkistaa. Lataa ensin tietokannat.</string>
+    <string name="link_check_virustotal">Avaa VirusTotal</string>
+    <string name="link_check_no_browser">Verkkoselainta ei ole käytettävissä.</string>
+    <string name="menu_scan_link">Tarkista linkki</string>
+    <string name="link_input_hint">Linkin osoite (URL)</string>
+    <string name="link_input_invalid">Kelvollista verkko-osoitetta ei löytynyt.</string>
+    <string name="update_databases_action">Päivitä tietokannat</string>
+    <string name="manifest_r_hidden_payload">Kuvaksi tai datatiedostoksi naamioitu koodi</string>
+    <string name="manifest_r_missing_code">Ilmoitettuja komponentteja puuttuu koodista (mahdollinen pakkaaja)</string>
 </resources>

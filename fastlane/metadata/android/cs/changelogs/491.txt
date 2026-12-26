@@ -1,0 +1,1 @@
+4.9.1: zkontrolujte odkaz (sdílením do Asclépios nebo volbou „Zkontrolovat odkaz“) v místní databázi a případně otevřete VirusTotal. Klepnutím na ikonu poslední aktualizace aktualizujete databáze. Analýza APK odhalí maskovaný kód a chybějící komponenty.

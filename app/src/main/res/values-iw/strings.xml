@@ -341,4 +341,16 @@
     <string name="settings_secure_screens">חסימת צילומי מסך</string>
     <string name="settings_secure_screens_sub">מסתיר את האפליקציה ברשימת האפליקציות האחרונות וחוסם צילומי מסך (נתיבים ושמות אפליקציות נשארים פרטיים)</string>
     <string name="custom_server_https_only">השתמשו בכתובת https:// (‏http:// מתקבלת רק עבור שרתי onion.‏)</string>
+    <string name="link_check_title">בדיקת קישור</string>
+    <string name="link_check_listed">%1$s נמצא ברשימת הדומיינים הזדוניים. אין לפתוח את הקישור הזה.</string>
+    <string name="link_check_not_listed">%1$s אינו ברשימה המקומית. זה לא מוכיח שהקישור בטוח.</string>
+    <string name="link_check_no_database">מסד נתוני הדומיינים אינו זמין: לא ניתן לבדוק את %1$s. יש להוריד תחילה את מסדי הנתונים.</string>
+    <string name="link_check_virustotal">פתיחת VirusTotal</string>
+    <string name="link_check_no_browser">אין דפדפן זמין.</string>
+    <string name="menu_scan_link">סריקת קישור</string>
+    <string name="link_input_hint">כתובת הקישור (URL)</string>
+    <string name="link_input_invalid">לא נמצאה כתובת אינטרנט תקינה.</string>
+    <string name="update_databases_action">עדכון מסדי הנתונים</string>
+    <string name="manifest_r_hidden_payload">קוד המוסווה כתמונה או כקובץ נתונים</string>
+    <string name="manifest_r_missing_code">רכיבים שהוצהרו חסרים בקוד (ייתכן שיש packer)</string>
 </resources>

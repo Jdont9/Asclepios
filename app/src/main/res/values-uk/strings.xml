@@ -349,4 +349,16 @@
     <string name="settings_secure_screens">Блокувати знімки екрана</string>
     <string name="settings_secure_screens_sub">Приховує застосунок у списку недавніх і блокує знімки екрана (шляхи й назви застосунків лишаються приватними)</string>
     <string name="custom_server_https_only">Використовуйте адресу https:// (http:// приймається лише для серверів .onion)</string>
+    <string name="link_check_title">Перевірка посилання</string>
+    <string name="link_check_listed">%1$s є у списку шкідливих доменів. Не відкривайте це посилання.</string>
+    <string name="link_check_not_listed">%1$s немає в локальному списку. Це не доводить, що посилання безпечне.</string>
+    <string name="link_check_no_database">База доменів недоступна: не вдалося перевірити %1$s. Спочатку завантажте бази даних.</string>
+    <string name="link_check_virustotal">Відкрити VirusTotal</string>
+    <string name="link_check_no_browser">Немає доступного веббраузера.</string>
+    <string name="menu_scan_link">Перевірити посилання</string>
+    <string name="link_input_hint">Адреса посилання (URL)</string>
+    <string name="link_input_invalid">Дійсну вебадресу не знайдено.</string>
+    <string name="update_databases_action">Оновити бази даних</string>
+    <string name="manifest_r_hidden_payload">Код, замаскований під зображення або файл даних</string>
+    <string name="manifest_r_missing_code">Оголошені компоненти відсутні в коді (можливий пакувальник)</string>
 </resources>

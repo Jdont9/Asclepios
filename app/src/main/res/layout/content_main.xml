@@ -214,10 +214,17 @@
                         android:padding="18dp"
                         android:background="@drawable/bg_card_inner">
 
+                        <!-- 48dp touch target, the negative margins keep the icon where it was -->
                         <ImageView
-                            android:layout_width="24dp"
-                            android:layout_height="24dp"
-                            android:importantForAccessibility="no"
+                            android:id="@+id/btnUpdateDatabases"
+                            android:layout_width="48dp"
+                            android:layout_height="48dp"
+                            android:layout_margin="-12dp"
+                            android:padding="12dp"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:contentDescription="@string/update_databases_action"
                             android:src="@drawable/ic_tile_update" />
 
                         <TextView

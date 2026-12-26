@@ -351,4 +351,16 @@
     <string name="settings_secure_screens">阻止截屏</string>
     <string name="settings_secure_screens_sub">在最近任务列表中隐藏应用并阻止截屏（路径和应用名称保持私密）</string>
     <string name="custom_server_https_only">请使用 https:// 地址（仅 .onion 服务器接受 http://）</string>
+    <string name="link_check_title">链接检查</string>
+    <string name="link_check_listed">%1$s 在恶意域名列表中。请勿打开此链接。</string>
+    <string name="link_check_not_listed">%1$s 不在本地列表中。这并不能证明该链接是安全的。</string>
+    <string name="link_check_no_database">域名数据库不可用：无法检查 %1$s。请先下载数据库。</string>
+    <string name="link_check_virustotal">打开 VirusTotal</string>
+    <string name="link_check_no_browser">没有可用的网络浏览器。</string>
+    <string name="menu_scan_link">扫描链接</string>
+    <string name="link_input_hint">链接地址（URL）</string>
+    <string name="link_input_invalid">未找到有效的网址。</string>
+    <string name="update_databases_action">更新数据库</string>
+    <string name="manifest_r_hidden_payload">伪装成图片或数据文件的代码</string>
+    <string name="manifest_r_missing_code">清单声明的组件在代码中缺失（可能使用了加壳）</string>
 </resources>

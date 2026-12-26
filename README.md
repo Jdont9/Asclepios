@@ -1,6 +1,6 @@
 > [!WARNING]
 > ### This is a fork of the [original](https://github.com/Divested-Mobile/Hypatia) (and discontinued) app from DivestOS.
-> ### This repository ([Jdont9/Hypatia](https://github.com/Jdont9/Hypatia)) is **Asclépios AV**, my personal fork of [MaintainTeam/Hypatia](https://github.com/MaintainTeam/Hypatia), see [Changes in this fork](#changes-in-this-fork-490).
+> ### This repository ([Jdont9/Asclepios](https://github.com/Jdont9/Asclepios)) is **Asclépios AV**, my personal fork of [MaintainTeam/Hypatia](https://github.com/MaintainTeam/Hypatia), see [Changes in this fork](#changes-in-this-fork-490).
 
 ![Banner](./fastlane/metadata/android/en-US/images/featureGraphic.png)
 
@@ -26,10 +26,12 @@ AI assistance
 
 I use [Claude](https://claude.ai) (Anthropic's AI assistant) to write and update the code of this fork, and to translate its strings and README files. Translations written this way may not have been reviewed by native speakers: corrections are welcome.
 
-Changes in this fork (4.9.0)
---------------------------
-Asclépios AV (application id `fr.jd.asclepios`) is [my personal fork](https://github.com/Jdont9/Hypatia) of [MaintainTeam/Hypatia](https://github.com/MaintainTeam/Hypatia), itself a fork of the discontinued [Divested-Mobile/Hypatia](https://github.com/Divested-Mobile/Hypatia). Signed APKs are on the [Releases page](https://github.com/Jdont9/Hypatia/releases). Compared to upstream `stable` (3.18):
+Changes in this fork (4.9.1)
+----------------------------
+Asclépios AV (application id `fr.jd.asclepios`) is [my personal fork](https://github.com/Jdont9/Asclepios) of [MaintainTeam/Hypatia](https://github.com/MaintainTeam/Hypatia), itself a fork of the discontinued [Divested-Mobile/Hypatia](https://github.com/Divested-Mobile/Hypatia). Signed APKs are on the [Releases page](https://github.com/Jdont9/Asclepios/releases). Compared to upstream `stable` (3.18):
 
+- **Link check and manual update (4.9.1):** share a link to Asclépios, or choose *Scan a link* in the home screen menu, to check its domain against the local database (no accessibility permission needed, nothing sent). The result can open the VirusTotal page of the domain in your browser. Only the domain is checked, and shortened links or redirects are not followed. On the home screen, tapping the icon of the last-update tile now updates the databases, on the networks allowed in the update settings.
+- **Hidden code hints (4.9.1):** APK files, and installed apps that do not come from a known store, are checked for code disguised as a picture or data file, and for declared components missing from the DEX code (possible packer). Both only add to the risk score, since legitimate apps also use packers.
 - **Translations (all languages complete):** every string of the app is now translated in all 27 languages (Afrikaans, Arabic, Bulgarian, Chinese Simplified and Traditional, Croatian, Czech, Estonian, Finnish, French, Galician, German, Greek, Hebrew, Indonesian, Italian, Japanese, Polish, Portuguese and Brazilian Portuguese, Romanian, Russian, Slovak, Spanish, Tamil, Turkish, Ukrainian), instead of 80 to 95 of the 323 strings for most of them. The translation badge is now generated from this repository (`graphics/translation-status.png`) instead of the Weblate project of the original Hypatia, and the IzzyOnDroid badge (original Hypatia) was removed. The README is available in French, German, Spanish, Italian, Polish and Turkish and kept in sync with this one.
 - **Online NSRL lookup (4.9.0, optional, off by default, no extra battery use):** Settings → Advanced → *NSRL online lookup* asks the [HashScanner](https://www.hashscanner.com/api) API whether a file that was just detected is cataloged in the NIST NSRL (1.5 billion+ known file hashes), with nothing to import. It needs your own HashScanner API key (a free account is enough), stored encrypted with the Android Keystore; a *Test* button checks it. Only the SHA-256 of a file the signature databases have just flagged is sent over https (never the file, and nothing at all while nothing is detected). Answers are cached on the device for later scans, a 429 (rate limit or monthly quota) pauses the lookups for a while, and the Tor/Orbot setting is honoured. A match does **not** whitelist the file, because the NSRL only says "cataloged", not "safe": the detection stays in the list and in the notification, with a "Known to the NIST NSRL: …" line to help you decide. Also fixed the NSRL tutorial link in the app, which did not open the tutorial.
 - **Temporary downloads (4.8.2):** the downloaded APK watcher skips Android's `.pending-` files while a download is in progress, avoiding premature APK audit notifications. The final file remains eligible for the audit when a file event is received; realtime malware scanning is unchanged. Files ending in `.part` or `.crdownload` are not treated as installable APKs either.
@@ -115,7 +117,6 @@ Features
 - Completely offline by default: Internet is only used to download signature databases, files will never ever leave your device (the optional online NSRL lookup, off by default, sends only the SHA-256 of a file that was just detected, never the file)
 - Optional automatic database updates: configurable frequency (6 h to once a week) and network (Wi-Fi only by default, mobile data optional), downloads only if the server has a newer file (HTTP 304)
 - Persistence: will automatically restart on boot/update
-- Tiny codebase: coming in at under 1000 sloc, it can be audited by even someone with basic programming experience
 - Minimal dependencies: the app only uses libraries when necessary
 - Signature databases can be enabled/disabled at the users demand
 

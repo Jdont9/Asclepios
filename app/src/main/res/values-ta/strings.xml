@@ -341,4 +341,16 @@
     <string name="settings_secure_screens">திரைப்பிடிப்புகளைத் தடு</string>
     <string name="settings_secure_screens_sub">சமீபத்திய பயன்பாடுகள் பட்டியலில் பயன்பாட்டை மறைத்து திரைப்பிடிப்புகளைத் தடுக்கிறது (பாதைகளும் பயன்பாட்டுப் பெயர்களும் தனிப்பட்டவை)</string>
     <string name="custom_server_https_only">https:// முகவரியைப் பயன்படுத்தவும் (http:// என்பது .onion சேவையகங்களுக்கு மட்டுமே ஏற்கப்படும்)</string>
+    <string name="link_check_title">இணைப்புச் சோதனை</string>
+    <string name="link_check_listed">%1$s தீங்கிழைக்கும் டொமைன்கள் பட்டியலில் உள்ளது. இந்த இணைப்பைத் திறக்க வேண்டாம்.</string>
+    <string name="link_check_not_listed">%1$s உள்ளூர் பட்டியலில் இல்லை. இணைப்பு பாதுகாப்பானது என்பதை இது நிரூபிக்காது.</string>
+    <string name="link_check_no_database">டொமைன் தரவுத்தளம் கிடைக்கவில்லை: %1$s சோதிக்க முடியவில்லை. முதலில் தரவுத்தளங்களைப் பதிவிறக்கவும்.</string>
+    <string name="link_check_virustotal">VirusTotal-ஐத் திற</string>
+    <string name="link_check_no_browser">இணைய உலாவி எதுவும் இல்லை.</string>
+    <string name="menu_scan_link">இணைப்பை ஸ்கேன் செய்</string>
+    <string name="link_input_hint">இணைப்பு முகவரி (URL)</string>
+    <string name="link_input_invalid">சரியான இணைய முகவரி எதுவும் இல்லை.</string>
+    <string name="update_databases_action">தரவுத்தளங்களைப் புதுப்பி</string>
+    <string name="manifest_r_hidden_payload">படம் அல்லது தரவுக் கோப்பாக மறைக்கப்பட்ட குறியீடு</string>
+    <string name="manifest_r_missing_code">அறிவிக்கப்பட்ட கூறுகள் குறியீட்டில் இல்லை (பேக்கர் இருக்கலாம்)</string>
 </resources>

@@ -342,4 +342,16 @@
     <string name="settings_secure_screens">Blochează capturile de ecran</string>
     <string name="settings_secure_screens_sub">Ascunde aplicația din lista aplicațiilor recente și blochează capturile de ecran (căile și numele aplicațiilor rămân private)</string>
     <string name="custom_server_https_only">Folosiți o adresă https:// (http:// este acceptat doar pentru serverele .onion)</string>
+    <string name="link_check_title">Verificare link</string>
+    <string name="link_check_listed">%1$s se află pe lista domeniilor periculoase. Nu deschideți acest link.</string>
+    <string name="link_check_not_listed">%1$s nu se află pe lista locală. Aceasta nu dovedește că linkul este sigur.</string>
+    <string name="link_check_no_database">Baza de domenii nu este disponibilă: %1$s nu a putut fi verificat. Descărcați mai întâi bazele de date.</string>
+    <string name="link_check_virustotal">Deschide VirusTotal</string>
+    <string name="link_check_no_browser">Niciun navigator web disponibil.</string>
+    <string name="menu_scan_link">Scanează un link</string>
+    <string name="link_input_hint">Adresa linkului (URL)</string>
+    <string name="link_input_invalid">Nu s-a găsit nicio adresă web validă.</string>
+    <string name="update_databases_action">Actualizează bazele de date</string>
+    <string name="manifest_r_hidden_payload">Cod deghizat ca imagine sau fișier de date</string>
+    <string name="manifest_r_missing_code">Componente declarate, dar absente din cod (posibil packer)</string>
 </resources>

@@ -1,0 +1,1 @@
+4.9.1: Links prüfen (mit Asclépios teilen oder „Link prüfen“) anhand der lokalen Datenbank, danach optional VirusTotal öffnen. Ein Tipp auf das Symbol der letzten Aktualisierung aktualisiert die Datenbanken. Die APK-Analyse erkennt getarnten Code und fehlende Komponenten.

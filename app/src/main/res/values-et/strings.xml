@@ -349,4 +349,16 @@
     <string name="settings_secure_screens">Blokeeri ekraanipildid</string>
     <string name="settings_secure_screens_sub">Peidab rakenduse hiljutiste rakenduste loendis ja blokeerib ekraanipildid (teed ja rakenduste nimed jäävad privaatseks)</string>
     <string name="custom_server_https_only">Kasutage https:// aadressi (http:// aktsepteeritakse ainult .onion serverite jaoks)</string>
+    <string name="link_check_title">Lingi kontroll</string>
+    <string name="link_check_listed">%1$s on pahatahtlike domeenide loendis. Ärge avage seda linki.</string>
+    <string name="link_check_not_listed">%1$s ei ole kohalikus loendis. See ei tõesta, et link on turvaline.</string>
+    <string name="link_check_no_database">Domeenide andmebaas pole saadaval: %1$s ei saanud kontrollida. Laadige esmalt andmebaasid alla.</string>
+    <string name="link_check_virustotal">Ava VirusTotal</string>
+    <string name="link_check_no_browser">Veebilehitseja pole saadaval.</string>
+    <string name="menu_scan_link">Kontrolli linki</string>
+    <string name="link_input_hint">Lingi aadress (URL)</string>
+    <string name="link_input_invalid">Kehtivat veebiaadressi ei leitud.</string>
+    <string name="update_databases_action">Uuenda andmebaase</string>
+    <string name="manifest_r_hidden_payload">Pildiks või andmefailiks maskeeritud kood</string>
+    <string name="manifest_r_missing_code">Deklareeritud komponendid puuduvad koodist (võimalik pakkija)</string>
 </resources>

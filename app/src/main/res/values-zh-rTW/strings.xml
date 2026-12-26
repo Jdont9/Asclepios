@@ -342,4 +342,16 @@
     <string name="settings_secure_screens">封鎖螢幕截圖</string>
     <string name="settings_secure_screens_sub">在最近使用的應用程式清單中隱藏應用程式並封鎖螢幕截圖（路徑與應用程式名稱保持私密）</string>
     <string name="custom_server_https_only">請使用 https:// 位址（僅 .onion 伺服器接受 http://）</string>
+    <string name="link_check_title">連結檢查</string>
+    <string name="link_check_listed">%1$s 在惡意網域清單中。請勿開啟此連結。</string>
+    <string name="link_check_not_listed">%1$s 不在本機清單中。這無法證明該連結是安全的。</string>
+    <string name="link_check_no_database">網域資料庫無法使用：無法檢查 %1$s。請先下載資料庫。</string>
+    <string name="link_check_virustotal">開啟 VirusTotal</string>
+    <string name="link_check_no_browser">沒有可用的網頁瀏覽器。</string>
+    <string name="menu_scan_link">掃描連結</string>
+    <string name="link_input_hint">連結網址（URL）</string>
+    <string name="link_input_invalid">找不到有效的網址。</string>
+    <string name="update_databases_action">更新資料庫</string>
+    <string name="manifest_r_hidden_payload">偽裝成圖片或資料檔的程式碼</string>
+    <string name="manifest_r_missing_code">宣告的元件在程式碼中缺少（可能使用了加殼）</string>
 </resources>

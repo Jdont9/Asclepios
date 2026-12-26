@@ -341,4 +341,16 @@
     <string name="settings_secure_screens">Блокиране на екранни снимки</string>
     <string name="settings_secure_screens_sub">Скрива приложението в списъка с последни приложения и блокира екранните снимки (пътищата и имената на приложенията остават лични)</string>
     <string name="custom_server_https_only">Използвайте https:// адрес (http:// се приема само за .onion сървъри)</string>
+    <string name="link_check_title">Проверка на връзка</string>
+    <string name="link_check_listed">%1$s е в списъка със зловредни домейни. Не отваряйте тази връзка.</string>
+    <string name="link_check_not_listed">%1$s не е в локалния списък. Това не доказва, че връзката е безопасна.</string>
+    <string name="link_check_no_database">Базата с домейни не е налична: %1$s не можа да бъде проверен. Първо изтеглете базите данни.</string>
+    <string name="link_check_virustotal">Отваряне на VirusTotal</string>
+    <string name="link_check_no_browser">Няма наличен уеб браузър.</string>
+    <string name="menu_scan_link">Сканиране на връзка</string>
+    <string name="link_input_hint">Адрес на връзката (URL)</string>
+    <string name="link_input_invalid">Не е намерен валиден уеб адрес.</string>
+    <string name="update_databases_action">Обновяване на базите данни</string>
+    <string name="manifest_r_hidden_payload">Код, маскиран като изображение или файл с данни</string>
+    <string name="manifest_r_missing_code">Декларирани компоненти липсват в кода (възможен пакер)</string>
 </resources>

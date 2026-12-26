@@ -341,4 +341,16 @@
     <string name="settings_secure_screens">Blokuj zrzuty ekranu</string>
     <string name="settings_secure_screens_sub">Ukrywa aplikację na liście ostatnich aplikacji i blokuje zrzuty ekranu (ścieżki i nazwy aplikacji są prywatne)</string>
     <string name="custom_server_https_only">Użyj adresu https:// (http:// jest akceptowane tylko dla serwerów .onion)</string>
+    <string name="link_check_title">Sprawdzanie linku</string>
+    <string name="link_check_listed">%1$s znajduje się na liście złośliwych domen. Nie otwieraj tego linku.</string>
+    <string name="link_check_not_listed">%1$s nie ma na lokalnej liście. Nie dowodzi to, że link jest bezpieczny.</string>
+    <string name="link_check_no_database">Baza domen jest niedostępna: nie można sprawdzić %1$s. Najpierw pobierz bazy danych.</string>
+    <string name="link_check_virustotal">Otwórz VirusTotal</string>
+    <string name="link_check_no_browser">Brak dostępnej przeglądarki.</string>
+    <string name="menu_scan_link">Sprawdź link</string>
+    <string name="link_input_hint">Adres linku (URL)</string>
+    <string name="link_input_invalid">Nie znaleziono prawidłowego adresu internetowego.</string>
+    <string name="update_databases_action">Zaktualizuj bazy danych</string>
+    <string name="manifest_r_hidden_payload">Kod udający obraz lub plik danych</string>
+    <string name="manifest_r_missing_code">Zadeklarowanych komponentów brak w kodzie (możliwy packer)</string>
 </resources>

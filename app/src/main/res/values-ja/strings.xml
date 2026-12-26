@@ -349,4 +349,16 @@
     <string name="settings_secure_screens">スクリーンショットをブロック</string>
     <string name="settings_secure_screens_sub">最近使ったアプリの一覧でアプリを隠し、スクリーンショットをブロックします（パスとアプリ名は非公開です）</string>
     <string name="custom_server_https_only">https:// アドレスを使用してください（http:// は .onion サーバーのみ許可されます）</string>
+    <string name="link_check_title">リンクの確認</string>
+    <string name="link_check_listed">%1$s は悪意のあるドメインの一覧に含まれています。このリンクを開かないでください。</string>
+    <string name="link_check_not_listed">%1$s はローカルの一覧にありません。安全であることを保証するものではありません。</string>
+    <string name="link_check_no_database">ドメインデータベースが利用できないため、%1$s を確認できませんでした。先にデータベースをダウンロードしてください。</string>
+    <string name="link_check_virustotal">VirusTotal を開く</string>
+    <string name="link_check_no_browser">利用できるウェブブラウザがありません。</string>
+    <string name="menu_scan_link">リンクをスキャン</string>
+    <string name="link_input_hint">リンクのアドレス（URL）</string>
+    <string name="link_input_invalid">有効なウェブアドレスが見つかりません。</string>
+    <string name="update_databases_action">データベースを更新</string>
+    <string name="manifest_r_hidden_payload">画像やデータファイルに偽装されたコード</string>
+    <string name="manifest_r_missing_code">宣言されたコンポーネントがコード内にありません（パッカーの可能性）</string>
 </resources>
